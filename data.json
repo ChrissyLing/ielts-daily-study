@@ -1,0 +1,1339 @@
+{
+  "season": "2026年5-8月",
+  "topics": [
+    {
+      "part": "Part 1",
+      "tag": "必考",
+      "titleEn": "Study or work",
+      "titleZh": "学习/工作",
+      "summary": "Part 1 最高频开场题，考官几乎必问",
+      "questions": [
+        "Do you work or are you a student?",
+        "What do you study / What's your job?",
+        "Do you like your major/job? Why?",
+        "What would you like to do in the future?"
+      ],
+      "cueCard": "",
+      "part3": [],
+      "tips": "准备「学生」和「上班族」两套答案；学生强调 major、course、campus；上班族强调 responsibility、team、career plan",
+      "keywords": [
+        "major",
+        "internship",
+        "colleague",
+        "deadline",
+        "promising"
+      ]
+    },
+    {
+      "part": "Part 1",
+      "tag": "必考",
+      "titleEn": "Hometown",
+      "titleZh": "家乡",
+      "summary": "经典必考题，需描述地点+感受+变化",
+      "questions": [
+        "Where is your hometown?",
+        "Is it a big city or a small town?",
+        "What do you like most about it?",
+        "Has it changed much over the years?"
+      ],
+      "cueCard": "",
+      "part3": [],
+      "tips": "用 2-3 个形容词概括家乡；准备「变化」对比句：Used to be… but now…",
+      "keywords": [
+        "hometown",
+        "countryside",
+        "coastal",
+        "prosperous",
+        "nostalgic"
+      ]
+    },
+    {
+      "part": "Part 1",
+      "tag": "必考",
+      "titleEn": "Accommodation",
+      "titleZh": "住所",
+      "summary": "描述居住类型、室友、优缺点",
+      "questions": [
+        "Do you live in a house or a flat?",
+        "Who do you live with?",
+        "What's your favourite room?",
+        "Would you like to move elsewhere?"
+      ],
+      "cueCard": "",
+      "part3": [],
+      "tips": "描述 layout、lighting、convenience；租房党可提 commute、rent、landlord",
+      "keywords": [
+        "flat",
+        "spacious",
+        "cozy",
+        "landlord",
+        "commute"
+      ]
+    },
+    {
+      "part": "Part 1",
+      "tag": "必考",
+      "titleEn": "The area you live in",
+      "titleZh": "生活区域",
+      "summary": "描述社区环境、配套、邻里",
+      "questions": [
+        "Do you like the area where you live?",
+        "What facilities are nearby?",
+        "Is it a good place for families?",
+        "How long have you lived there?"
+      ],
+      "cueCard": "",
+      "part3": [],
+      "tips": "围绕 shops、transport、parks、safety 展开；对比 quiet vs vibrant",
+      "keywords": [
+        "neighborhood",
+        "facilities",
+        "convenient",
+        "vibrant",
+        "within walking distance"
+      ]
+    },
+    {
+      "part": "Part 1",
+      "tag": "必考",
+      "titleEn": "Cities",
+      "titleZh": "城市",
+      "summary": "2026 5-8 新增超高频，谈喜欢/不喜欢的城市",
+      "questions": [
+        "What's your favourite city?",
+        "Would you like to live in a big city?",
+        "What makes a city attractive?",
+        "Are cities in your country changing?"
+      ],
+      "cueCard": "",
+      "part3": [],
+      "tips": "可从 public transport、culture、job opportunities 角度回答",
+      "keywords": [
+        "metropolitan",
+        "skyline",
+        "infrastructure",
+        "bustling",
+        "urban"
+      ]
+    },
+    {
+      "part": "Part 1",
+      "tag": "新题",
+      "titleEn": "Singing",
+      "titleZh": "唱歌",
+      "summary": "新题：个人习惯与情感表达",
+      "questions": [
+        "Do you like singing?",
+        "When do you usually sing?",
+        "Did you learn to sing when you were a child?",
+        "Would you like to be a singer?"
+      ],
+      "cueCard": "",
+      "part3": [],
+      "tips": "不会唱可说 enjoy listening；karaoke、shower singing 都是真实答案",
+      "keywords": [
+        "karaoke",
+        "tune",
+        "lyrics",
+        "tone-deaf",
+        "hum"
+      ]
+    },
+    {
+      "part": "Part 1",
+      "tag": "新题",
+      "titleEn": "Tidiness",
+      "titleZh": "整洁",
+      "summary": "新题：生活习惯与性格关联",
+      "questions": [
+        "Are you a tidy person?",
+        "How do you keep your room tidy?",
+        "Do you think children should learn to be tidy?",
+        "Is it important to be tidy at work?"
+      ],
+      "cueCard": "",
+      "part3": [],
+      "tips": "诚实回答即可；messy 也可说 working under pressure",
+      "keywords": [
+        "tidy",
+        "organised",
+        "clutter",
+        "neat",
+        "spring clean"
+      ]
+    },
+    {
+      "part": "Part 1",
+      "tag": "新题",
+      "titleEn": "Science",
+      "titleZh": "科学",
+      "summary": "与 2026 科技/教育话题相关",
+      "questions": [
+        "Did you like science at school?",
+        "What science subject interests you?",
+        "Do you read science news?",
+        "Should children learn science from a young age?"
+      ],
+      "cueCard": "",
+      "part3": [],
+      "tips": "biology/chemistry/physics 选一门展开；联系 daily life",
+      "keywords": [
+        "experiment",
+        "biology",
+        "breakthrough",
+        "curiosity",
+        "logical"
+      ]
+    },
+    {
+      "part": "Part 1",
+      "tag": "新题",
+      "titleEn": "Watch",
+      "titleZh": "手表",
+      "summary": "新题：物品+习惯+科技替代",
+      "questions": [
+        "Do you wear a watch?",
+        "Have you ever received a watch as a gift?",
+        "Why do some people like expensive watches?",
+        "Do you think watches are still useful?"
+      ],
+      "cueCard": "",
+      "part3": [],
+      "tips": "对比 smartwatch vs traditional watch",
+      "keywords": [
+        "smartwatch",
+        "timepiece",
+        "punctual",
+        "accessory",
+        "digital"
+      ]
+    },
+    {
+      "part": "Part 1",
+      "tag": "新题",
+      "titleEn": "Park",
+      "titleZh": "公园",
+      "summary": "与 Public parks 保留题呼应",
+      "questions": [
+        "Do you often go to parks?",
+        "What do people do in parks in your city?",
+        "Did you go to parks when you were a child?",
+        "Should cities have more parks?"
+      ],
+      "cueCard": "",
+      "part3": [],
+      "tips": "描述 jog、 picnic、walk the dog 等活动",
+      "keywords": [
+        "greenery",
+        "jogging",
+        "bench",
+        "playground",
+        "refreshing"
+      ]
+    },
+    {
+      "part": "Part 1",
+      "tag": "新题",
+      "titleEn": "Websites",
+      "titleZh": "网站",
+      "summary": "互联网使用习惯",
+      "questions": [
+        "What websites do you often visit?",
+        "Do you prefer using apps or websites?",
+        "Have you ever built a website?",
+        "Are there any dangerous websites?"
+      ],
+      "cueCard": "",
+      "part3": [],
+      "tips": "可说 news、shopping、learning 类网站",
+      "keywords": [
+        "browser",
+        "bookmark",
+        "user-friendly",
+        "scroll",
+        "online"
+      ]
+    },
+    {
+      "part": "Part 1",
+      "tag": "新题",
+      "titleEn": "Feeling bored",
+      "titleZh": "感到无聊",
+      "summary": "情绪与休闲方式",
+      "questions": [
+        "Do you often feel bored?",
+        "What do you do when you feel bored?",
+        "Did you feel bored more as a child?",
+        "Is boredom good for creativity?"
+      ],
+      "cueCard": "",
+      "part3": [],
+      "tips": "给具体 activity：podcast、walk、cook",
+      "keywords": [
+        "boredom",
+        "kill time",
+        "distracted",
+        "entertaining",
+        "monotonous"
+      ]
+    },
+    {
+      "part": "Part 1",
+      "tag": "新题",
+      "titleEn": "The space",
+      "titleZh": "外太空与星空",
+      "summary": "2026 高频科学兴趣题",
+      "questions": [
+        "Are you interested in outer space?",
+        "Have you ever watched stars at night?",
+        "Do you want to travel to space?",
+        "Should governments spend money on space exploration?"
+      ],
+      "cueCard": "",
+      "part3": [],
+      "tips": "可提 documentary、planet、astronomy",
+      "keywords": [
+        "astronomy",
+        "planet",
+        "telescope",
+        "universe",
+        "stargazing"
+      ]
+    },
+    {
+      "part": "Part 1",
+      "tag": "新题",
+      "titleEn": "Music",
+      "titleZh": "音乐",
+      "summary": "与 Singing 可区分：偏好与场景",
+      "questions": [
+        "What kind of music do you like?",
+        "When do you listen to music?",
+        "Did you learn a musical instrument?",
+        "Do you think music is important in education?"
+      ],
+      "cueCard": "",
+      "part3": [],
+      "tips": "说 1-2 种 genre 并举例；可提 live concert、streaming",
+      "keywords": [
+        "genre",
+        "playlist",
+        "concert",
+        "soothing",
+        "catchy"
+      ]
+    },
+    {
+      "part": "Part 1",
+      "tag": "新题",
+      "titleEn": "Dream and ambition",
+      "titleZh": "梦想与抱负",
+      "summary": "个人目标与动机",
+      "questions": [
+        "What was your childhood dream?",
+        "Do you still have the same ambition?",
+        "What job would you like to do in the future?",
+        "Are ambitions important for young people?"
+      ],
+      "cueCard": "",
+      "part3": [],
+      "tips": "用具体例子，避免空泛 I want to be successful",
+      "keywords": [
+        "ambition",
+        "aspiration",
+        "fulfilling",
+        "set a goal",
+        "passionate"
+      ]
+    },
+    {
+      "part": "Part 1",
+      "tag": "新题",
+      "titleEn": "Teachers",
+      "titleZh": "老师",
+      "summary": "教育经历与影响",
+      "questions": [
+        "Do you have a favourite teacher?",
+        "Would you like to be a teacher?",
+        "What makes a good teacher?",
+        "How has teaching changed in your country?"
+      ],
+      "cueCard": "",
+      "part3": [],
+      "tips": "描述一位具体老师及影响；good teacher 说 2-3 品质",
+      "keywords": [
+        "patient",
+        "inspiring",
+        "strict",
+        "mentor",
+        "explain clearly"
+      ]
+    },
+    {
+      "part": "Part 1",
+      "tag": "新题",
+      "titleEn": "Social media",
+      "titleZh": "社交媒体",
+      "summary": "保留+新题双重热度",
+      "questions": [
+        "Do you use social media?",
+        "Which platform do you use most?",
+        "Do you share personal life online?",
+        "What are the disadvantages of social media?"
+      ],
+      "cueCard": "",
+      "part3": [],
+      "tips": "利弊 balanced answer；提 privacy、addiction",
+      "keywords": [
+        "platform",
+        "follow",
+        "viral",
+        "influencer",
+        "scroll"
+      ]
+    },
+    {
+      "part": "Part 1",
+      "tag": "新题",
+      "titleEn": "Talking to elderly people",
+      "titleZh": "与老人交谈",
+      "summary": "2026 全新话题",
+      "questions": [
+        "Do you often talk to elderly people?",
+        "What do you usually talk about?",
+        "Do you learn anything from them?",
+        "Should young people spend more time with the elderly?"
+      ],
+      "cueCard": "",
+      "part3": [],
+      "tips": "可聊 grandparents、邻居老人；强调 respect 和 life experience",
+      "keywords": [
+        "respect",
+        "life experience",
+        "patient",
+        "generation gap",
+        "wisdom"
+      ]
+    },
+    {
+      "part": "Part 1",
+      "tag": "保留",
+      "titleEn": "Mirrors",
+      "titleZh": "镜子",
+      "summary": "物品+习惯题",
+      "questions": [
+        "Do you often look in the mirror?",
+        "When do you use a mirror?",
+        "Have you ever bought a mirror?",
+        "Do you think mirrors are important?"
+      ],
+      "cueCard": "",
+      "part3": [],
+      "tips": "诚实回答；可说 check appearance before going out",
+      "keywords": [
+        "reflection",
+        "appearance",
+        "dress up",
+        "self-conscious",
+        "bathroom"
+      ]
+    },
+    {
+      "part": "Part 1",
+      "tag": "保留",
+      "titleEn": "Gifts",
+      "titleZh": "礼物",
+      "summary": "送礼收礼经历",
+      "questions": [
+        "Do you enjoy giving gifts?",
+        "What gift have you received recently?",
+        "Do you prefer handmade gifts?",
+        "When do people give gifts in your country?"
+      ],
+      "cueCard": "",
+      "part3": [],
+      "tips": "准备具体礼物例子；中外节日送礼习俗对比",
+      "keywords": [
+        "thoughtful",
+        "surprise",
+        "wrap",
+        "meaningful",
+        "occasion"
+      ]
+    },
+    {
+      "part": "Part 1",
+      "tag": "保留",
+      "titleEn": "Car trip",
+      "titleZh": "汽车/自驾",
+      "summary": "交通与旅行",
+      "questions": [
+        "Do you like travelling by car?",
+        "When was your last long car trip?",
+        "Do you prefer driving or being driven?",
+        "Are cars popular in your country?"
+      ],
+      "cueCard": "",
+      "part3": [],
+      "tips": "描述一次具体 road trip；可说 scenery、music、companions",
+      "keywords": [
+        "road trip",
+        "highway",
+        "traffic jam",
+        "driver",
+        "scenic route"
+      ]
+    },
+    {
+      "part": "Part 1",
+      "tag": "保留",
+      "titleEn": "Mobile phones",
+      "titleZh": "手机",
+      "summary": "几乎每场可能出现",
+      "questions": [
+        "How often do you use your phone?",
+        "What apps do you use most?",
+        "Do you ever switch off your phone?",
+        "Has the phone changed your life?"
+      ],
+      "cueCard": "",
+      "part3": [],
+      "tips": "平衡利弊；提 screen time、productivity、connection",
+      "keywords": [
+        "addicted",
+        "notification",
+        "screen time",
+        "convenient",
+        "upgrade"
+      ]
+    },
+    {
+      "part": "Part 1",
+      "tag": "保留",
+      "titleEn": "Weather",
+      "titleZh": "天气",
+      "summary": "经典题，描述+偏好+季节",
+      "questions": [
+        "What's the weather like today?",
+        "Do you like hot or cold weather?",
+        "Does weather affect your mood?",
+        "Has weather changed in your country?"
+      ],
+      "cueCard": "",
+      "part3": [],
+      "tips": "用具体季节描述；mood 可答 rainy days → stay indoors",
+      "keywords": [
+        "humid",
+        "breeze",
+        "forecast",
+        "miserable",
+        "mild"
+      ]
+    },
+    {
+      "part": "Part 1",
+      "tag": "保留",
+      "titleEn": "Reading",
+      "titleZh": "阅读",
+      "summary": "阅读习惯与类型",
+      "questions": [
+        "Do you like reading?",
+        "What kind of books do you read?",
+        "Do you prefer e-books or paper books?",
+        "Did you read a lot as a child?"
+      ],
+      "cueCard": "",
+      "part3": [],
+      "tips": "说 1-2 本具体书或类型；fiction vs non-fiction",
+      "keywords": [
+        "novel",
+        "non-fiction",
+        "page-turner",
+        "bookmark",
+        "kindle"
+      ]
+    },
+    {
+      "part": "Part 1",
+      "tag": "保留",
+      "titleEn": "Shopping",
+      "titleZh": "购物",
+      "summary": "消费方式与偏好",
+      "questions": [
+        "Do you like shopping?",
+        "Do you prefer online or in-store shopping?",
+        "Do you often buy things you don't need?",
+        "Is shopping popular among young people?"
+      ],
+      "cueCard": "",
+      "part3": [],
+      "tips": "对比 online vs offline；可说 impulse buying",
+      "keywords": [
+        "bargain",
+        "retail",
+        "checkout",
+        "impulse buy",
+        "window shopping"
+      ]
+    },
+    {
+      "part": "Part 1",
+      "tag": "保留",
+      "titleEn": "Public transport",
+      "titleZh": "公共交通",
+      "summary": "出行方式",
+      "questions": [
+        "Do you use public transport?",
+        "What is the most popular transport in your city?",
+        "Will you use public transport more in the future?",
+        "What can be improved?"
+      ],
+      "cueCard": "",
+      "part3": [],
+      "tips": "说 subway/bus/bike sharing；提 rush hour、crowded",
+      "keywords": [
+        "subway",
+        "commute",
+        "rush hour",
+        "affordable",
+        "crowded"
+      ]
+    },
+    {
+      "part": "Part 1",
+      "tag": "保留",
+      "titleEn": "Apps",
+      "titleZh": "应用程序",
+      "summary": "与 Websites 互补",
+      "questions": [
+        "What apps have you used recently?",
+        "What kinds of apps are popular in your country?",
+        "Do you prefer to download free or paid apps?",
+        "Do apps make life easier?"
+      ],
+      "cueCard": "",
+      "part3": [],
+      "tips": "举 2-3 个具体 app 及用途",
+      "keywords": [
+        "download",
+        "update",
+        "user interface",
+        "subscription",
+        "efficient"
+      ]
+    },
+    {
+      "part": "Part 1",
+      "tag": "保留",
+      "titleEn": "Public parks or gardens",
+      "titleZh": "公园与花园",
+      "summary": "城市休闲",
+      "questions": [
+        "Are there many parks in your city?",
+        "How often do you visit parks?",
+        "What activities can people do there?",
+        "Should parks be free?"
+      ],
+      "cueCard": "",
+      "part3": [],
+      "tips": "描述本地具体公园；jogging、 picnic、exercise",
+      "keywords": [
+        "greenery",
+        "jogging",
+        "picnic",
+        "landscape",
+        "relaxing"
+      ]
+    },
+    {
+      "part": "Part 2",
+      "tag": "新题",
+      "titleEn": "A person in the medical field",
+      "titleZh": "从事医疗行业的人",
+      "summary": "描述一位医疗从业者，强调品质与影响",
+      "questions": [],
+      "cueCard": "Describe a person who works in the medical field.\nYou should say:\n- who this person is\n- how you know this person\n- what this person does\n- and explain why you admire this person",
+      "part3": [
+        "What qualities should a good doctor have?",
+        "Is it important for doctors to communicate well?",
+        "Should medical students pay high tuition?",
+        "How can healthcare be improved in your country?"
+      ],
+      "tips": "用 PEEP 结构：是谁→做什么→为何印象深刻→感受",
+      "keywords": [
+        "compassionate",
+        "diagnose",
+        "dedicated",
+        "healthcare",
+        "trustworthy"
+      ]
+    },
+    {
+      "part": "Part 2",
+      "tag": "新题",
+      "titleEn": "A business person you admire",
+      "titleZh": "喜欢的商业人物",
+      "summary": "人物题：企业家/商人，谈品质与成功",
+      "questions": [],
+      "cueCard": "Describe a successful business person you admire.\nYou should say:\n- who this person is\n- how you know about this person\n- what this person has achieved\n- and explain why you admire this person",
+      "part3": [
+        "Is it easy to start a business in your country?",
+        "What skills do entrepreneurs need?",
+        "Should famous businessmen be role models?",
+        "Are family businesses common in your country?"
+      ],
+      "tips": "选真实或知名人物，重点在 qualities 而非流水账",
+      "keywords": [
+        "entrepreneur",
+        "innovative",
+        "risk-taking",
+        "vision",
+        "resilient"
+      ]
+    },
+    {
+      "part": "Part 2",
+      "tag": "新题",
+      "titleEn": "A boring place",
+      "titleZh": "无聊的地方",
+      "summary": "地点题：描述 boring 的原因与感受",
+      "questions": [],
+      "cueCard": "Describe a boring place you have been to.\nYou should say:\n- where it is\n- when you went there\n- what you did there\n- and explain why you found it boring",
+      "part3": [
+        "Why do some people live in boring places?",
+        "How can small towns become more attractive?",
+        "Do you prefer living in a lively or quiet area?",
+        "How does the environment affect people's mood?"
+      ],
+      "tips": "不要说得太 negative，可转写为 quiet / not much to do",
+      "keywords": [
+        "dull",
+        "monotonous",
+        "remote",
+        "lifeless",
+        "uneventful"
+      ]
+    },
+    {
+      "part": "Part 2",
+      "tag": "新题",
+      "titleEn": "A tall building you like/dislike",
+      "titleZh": "喜欢或不喜欢的高建筑",
+      "summary": "地点/建筑题，描述外观与功能",
+      "questions": [],
+      "cueCard": "Describe a tall building you like or dislike.\nYou should say:\n- where it is\n- what it looks like\n- what it is used for\n- and explain why you like or dislike it",
+      "part3": [
+        "Why do cities build skyscrapers?",
+        "Should old buildings be protected?",
+        "Are tall buildings safe?",
+        "How does architecture affect city identity?"
+      ],
+      "tips": "准备 like 和 dislike 两个版本",
+      "keywords": [
+        "skyscraper",
+        "architecture",
+        "landmark",
+        "modern",
+        "spectacular"
+      ]
+    },
+    {
+      "part": "Part 2",
+      "tag": "新题",
+      "titleEn": "A building you want to visit",
+      "titleZh": "想参观的建筑",
+      "summary": "地点题：历史/现代建筑均可",
+      "questions": [],
+      "cueCard": "Describe a building you would like to visit.\nYou should say:\n- what building it is\n- where it is\n- what you know about it\n- and explain why you want to visit it",
+      "part3": [
+        "Why do people visit famous buildings?",
+        "Should governments spend money on maintaining old buildings?",
+        "How has architecture changed?",
+        "Do buildings reflect culture?"
+      ],
+      "tips": "说明 architectural style 和 emotional reason",
+      "keywords": [
+        "cathedral",
+        "heritage",
+        "magnificent",
+        "tourist attraction",
+        "photogenic"
+      ]
+    },
+    {
+      "part": "Part 2",
+      "tag": "新题",
+      "titleEn": "A place you travelled to",
+      "titleZh": "去旅行的地方",
+      "summary": "旅行地点，强调经历与印象",
+      "questions": [],
+      "cueCard": "Describe a place you have travelled to.\nYou should say:\n- where it is\n- when you went there\n- what you did there\n- and explain why you enjoyed the trip",
+      "part3": [
+        "Why do people like travelling?",
+        "Is international travel important for young people?",
+        "How does tourism affect local communities?",
+        "Will travel become easier in the future?"
+      ],
+      "tips": "用 sensory details：food, people, scenery",
+      "keywords": [
+        "itinerary",
+        "memorable",
+        "scenic",
+        "local cuisine",
+        "culture shock"
+      ]
+    },
+    {
+      "part": "Part 2",
+      "tag": "新题",
+      "titleEn": "Food eaten on a special occasion",
+      "titleZh": "特别场景下吃的食物",
+      "summary": "物品/事件题：节日/庆祝食物",
+      "questions": [],
+      "cueCard": "Describe a special food you ate on a special occasion.\nYou should say:\n- what the food was\n- when and where you ate it\n- who you were with\n- and explain why it was special",
+      "part3": [
+        "Why is food important in celebrations?",
+        "Do people eat healthier now?",
+        "Should children learn to cook?",
+        "How has fast food changed eating habits?"
+      ],
+      "tips": "描述 taste、preparation、family tradition",
+      "keywords": [
+        "cuisine",
+        "delicacy",
+        "festive",
+        "recipe",
+        "gathering"
+      ]
+    },
+    {
+      "part": "Part 2",
+      "tag": "新题",
+      "titleEn": "An animal you want to learn about",
+      "titleZh": "想多了解的动物",
+      "summary": "物品/自然题",
+      "questions": [],
+      "cueCard": "Describe an animal you would like to learn more about.\nYou should say:\n- what animal it is\n- where it lives\n- what you know about it\n- and explain why you want to learn about it",
+      "part3": [
+        "Should animals be kept in zoos?",
+        "How can we protect endangered animals?",
+        "Why do children like animals?",
+        "Do people in your country keep pets?"
+      ],
+      "tips": "可说 habitat、behavior、conservation",
+      "keywords": [
+        "habitat",
+        "endangered",
+        "species",
+        "wildlife",
+        "fascinating"
+      ]
+    },
+    {
+      "part": "Part 2",
+      "tag": "新题",
+      "titleEn": "A traditional product",
+      "titleZh": "喜欢的传统物品",
+      "summary": "文化+物品题",
+      "questions": [],
+      "cueCard": "Describe a traditional product from your country.\nYou should say:\n- what it is\n- how it is made\n- when people use it\n- and explain why it is important",
+      "part3": [
+        "Why are traditional products important?",
+        "Should traditional skills be taught in school?",
+        "Do tourists buy traditional products?",
+        "Will traditional products disappear?"
+      ],
+      "tips": "联系 heritage、craftsmanship",
+      "keywords": [
+        "handicraft",
+        "heritage",
+        "authentic",
+        "workmanship",
+        "souvenir"
+      ]
+    },
+    {
+      "part": "Part 2",
+      "tag": "新题",
+      "titleEn": "Local news",
+      "titleZh": "本地新闻",
+      "summary": "事件题：近期本地新闻",
+      "questions": [],
+      "cueCard": "Describe a piece of local news you recently heard.\nYou should say:\n- what the news was\n- where you heard it\n- who was involved\n- and explain how you felt about it",
+      "part3": [
+        "How do people get news today?",
+        "Is local news more important than international news?",
+        "Should news always be true?",
+        "Do young people care about news?"
+      ],
+      "tips": "选 positive/neutral 新闻，说明 impact",
+      "keywords": [
+        "headline",
+        "community",
+        "report",
+        "concern",
+        "awareness"
+      ]
+    },
+    {
+      "part": "Part 2",
+      "tag": "新题",
+      "titleEn": "Watching a sports event",
+      "titleZh": "看体育比赛的经历",
+      "summary": "事件题：现场或电视观赛",
+      "questions": [],
+      "cueCard": "Describe a time you watched a sports event.\nYou should say:\n- what event it was\n- where you watched it\n- who you were with\n- and explain how you felt",
+      "part3": [
+        "Why do people like watching sports?",
+        "Should governments fund sports?",
+        "Are professional athletes overpaid?",
+        "Do sports bring people together?"
+      ],
+      "tips": "描述 atmosphere、emotion、result",
+      "keywords": [
+        "atmosphere",
+        "cheer",
+        "competitive",
+        "stadium",
+        "thrilling"
+      ]
+    },
+    {
+      "part": "Part 2",
+      "tag": "新题",
+      "titleEn": "Trying a new activity",
+      "titleZh": "尝试新活动",
+      "summary": "经历题：第一次尝试",
+      "questions": [],
+      "cueCard": "Describe a time you tried a new activity.\nYou should say:\n- what the activity was\n- when and where you tried it\n- why you tried it\n- and explain how you felt about it",
+      "part3": [
+        "Why do people try new things?",
+        "Is it harder for adults to learn new skills?",
+        "Should schools offer more activities?",
+        "How important is courage?"
+      ],
+      "tips": "强调 nervous → confident 的变化",
+      "keywords": [
+        "challenging",
+        "step out of comfort zone",
+        "rewarding",
+        "beginner",
+        "nerve-racking"
+      ]
+    },
+    {
+      "part": "Part 2",
+      "tag": "新题",
+      "titleEn": "Waiting for something special",
+      "titleZh": "等待特殊事情",
+      "summary": "事件题：期待与结果",
+      "questions": [],
+      "cueCard": "Describe a time you waited for something special.\nYou should say:\n- what you waited for\n- how long you waited\n- what you did while waiting\n- and explain how you felt",
+      "part3": [
+        "Are people less patient nowadays?",
+        "Is waiting always unpleasant?",
+        "How has technology changed waiting?",
+        "Should children learn to be patient?"
+      ],
+      "tips": "用 timeline 叙述 waiting process",
+      "keywords": [
+        "anticipation",
+        "countdown",
+        "worth the wait",
+        "anxious",
+        "excited"
+      ]
+    },
+    {
+      "part": "Part 2",
+      "tag": "新题",
+      "titleEn": "A power cut experience",
+      "titleZh": "停电的经历",
+      "summary": "事件题：意外情况",
+      "questions": [],
+      "cueCard": "Describe a time when there was a power cut.\nYou should say:\n- when and where it happened\n- how long it lasted\n- what you did\n- and explain how you felt",
+      "part3": [
+        "How dependent are people on electricity?",
+        "Should cities prepare for power failures?",
+        "How can energy be saved?",
+        "Is renewable energy reliable?"
+      ],
+      "tips": "可说 inconvenience 和 family bonding",
+      "keywords": [
+        "blackout",
+        "candle",
+        "inconvenience",
+        "generator",
+        "unexpected"
+      ]
+    },
+    {
+      "part": "Part 2",
+      "tag": "新题",
+      "titleEn": "A traditional custom",
+      "titleZh": "传统习俗",
+      "summary": "文化事件题",
+      "questions": [],
+      "cueCard": "Describe a traditional custom in your country.\nYou should say:\n- what the custom is\n- when it happens\n- what people do\n- and explain why it is important",
+      "part3": [
+        "Why do traditions change?",
+        "Should traditions be kept?",
+        "How do customs differ between regions?",
+        "Do foreigners enjoy local customs?"
+      ],
+      "tips": "描述 origin、process、personal meaning",
+      "keywords": [
+        "ritual",
+        "generation",
+        "preserve",
+        "ceremony",
+        "significance"
+      ]
+    },
+    {
+      "part": "Part 2",
+      "tag": "新题",
+      "titleEn": "Fixing something broken",
+      "titleZh": "修复坏东西",
+      "summary": "事件题：repair experience",
+      "questions": [],
+      "cueCard": "Describe a time you fixed something that was broken.\nYou should say:\n- what was broken\n- how it got broken\n- how you fixed it\n- and explain how you felt",
+      "part3": [
+        "Do people repair things or buy new ones?",
+        "Should schools teach repair skills?",
+        "Is it cheaper to repair than replace?",
+        "How does consumer culture affect repair?"
+      ],
+      "tips": "可说 skill learned 或 ask for help",
+      "keywords": [
+        "repair",
+        "malfunction",
+        "fix",
+        "DIY",
+        "technician"
+      ]
+    },
+    {
+      "part": "Part 2",
+      "tag": "新题",
+      "titleEn": "Changing a decision",
+      "titleZh": "改变决定的时刻",
+      "summary": "决策经历题",
+      "questions": [],
+      "cueCard": "Describe a time you changed your decision.\nYou should say:\n- what the decision was\n- why you changed it\n- what happened after\n- and explain how you felt",
+      "part3": [
+        "Do people change decisions easily?",
+        "Is it good to be decisive?",
+        "Who helps people make decisions?",
+        "How important is planning?"
+      ],
+      "tips": "说明 original plan → change → outcome",
+      "keywords": [
+        "reconsider",
+        "regret",
+        "weigh up",
+        "turn out",
+        "spontaneous"
+      ]
+    },
+    {
+      "part": "Part 2",
+      "tag": "保留",
+      "titleEn": "A childhood friend",
+      "titleZh": "童年最好的朋友",
+      "summary": "经典人物题",
+      "questions": [],
+      "cueCard": "Describe a friend from your childhood.\nYou should say:\n- who this person is\n- how you became friends\n- what you did together\n- and explain why this person was special",
+      "part3": [
+        "Is childhood friendship important?",
+        "Do adults keep childhood friends?",
+        "How do people make friends now?",
+        "Are online friends real friends?"
+      ],
+      "tips": "描述 personality + shared memory",
+      "keywords": [
+        "playmate",
+        "reunite",
+        "innocent",
+        "bond",
+        "memorable"
+      ]
+    },
+    {
+      "part": "Part 2",
+      "tag": "保留",
+      "titleEn": "A successful entrepreneur",
+      "titleZh": "成功创业者",
+      "summary": "人物+商业题",
+      "questions": [],
+      "cueCard": "Describe a successful entrepreneur you know or know about.\nYou should say:\n- who this person is\n- what business they run\n- how they became successful\n- and explain why you admire them",
+      "part3": [
+        "What risks do entrepreneurs take?",
+        "Should universities teach entrepreneurship?",
+        "Is failure part of success?",
+        "Why do some businesses fail?"
+      ],
+      "tips": "focus on qualities and journey",
+      "keywords": [
+        "startup",
+        "perseverance",
+        "innovation",
+        "setback",
+        "motivated"
+      ]
+    },
+    {
+      "part": "Part 2",
+      "tag": "保留",
+      "titleEn": "A person who loves planting",
+      "titleZh": "热爱种植的人",
+      "summary": "人物+自然题",
+      "questions": [],
+      "cueCard": "Describe a person who enjoys planting or gardening.\nYou should say:\n- who this person is\n- what they plant\n- how often they do it\n- and explain why they enjoy it",
+      "part3": [
+        "Why do people grow plants at home?",
+        "Is gardening popular in cities?",
+        "Should schools have gardens?",
+        "How does nature affect wellbeing?"
+      ],
+      "tips": "可说 balcony garden、plants、patience",
+      "keywords": [
+        "gardening",
+        "nurture",
+        "organic",
+        "green thumb",
+        "therapeutic"
+      ]
+    },
+    {
+      "part": "Part 2",
+      "tag": "保留",
+      "titleEn": "A future doctor",
+      "titleZh": "未来想做的医生",
+      "summary": "人物/理想题",
+      "questions": [],
+      "cueCard": "Describe someone you know who wants to be a doctor.\nYou should say:\n- who this person is\n- why they want to be a doctor\n- what they are doing to achieve it\n- and explain how you feel about their ambition",
+      "part3": [
+        "Is being a doctor a respected job?",
+        "What challenges do doctors face?",
+        "Should doctors be well paid?",
+        "Will AI replace doctors?"
+      ],
+      "tips": "可说 motivation、study path、ideal doctor",
+      "keywords": [
+        "physician",
+        "specialist",
+        "diagnose",
+        "compassion",
+        "lifesaver"
+      ]
+    },
+    {
+      "part": "Part 2",
+      "tag": "保留",
+      "titleEn": "Your favourite city",
+      "titleZh": "最喜欢的城市",
+      "summary": "地点题高频",
+      "questions": [],
+      "cueCard": "Describe your favourite city.\nYou should say:\n- where it is\n- what it is famous for\n- what you can do there\n- and explain why you like it",
+      "part3": [
+        "Why do people move to cities?",
+        "Are big cities overcrowded?",
+        "How can cities be improved?",
+        "Will cities grow bigger?"
+      ],
+      "tips": "从 culture、food、people、transport 展开",
+      "keywords": [
+        "cosmopolitan",
+        "landmark",
+        "lively",
+        "diverse",
+        "memorable"
+      ]
+    },
+    {
+      "part": "Part 2",
+      "tag": "保留",
+      "titleEn": "An interesting building",
+      "titleZh": "有趣建筑",
+      "summary": "建筑地点题",
+      "questions": [],
+      "cueCard": "Describe an interesting building you have visited.\nYou should say:\n- where it is\n- what it looks like\n- what it is used for\n- and explain why you find it interesting",
+      "part3": [
+        "Why do cities need iconic buildings?",
+        "Should buildings be practical or beautiful?",
+        "How does architecture affect tourism?",
+        "Are modern buildings better?"
+      ],
+      "tips": "描述 design、history、feeling",
+      "keywords": [
+        "architecture",
+        "unique",
+        "historical",
+        "design",
+        "impressive"
+      ]
+    },
+    {
+      "part": "Part 2",
+      "tag": "保留",
+      "titleEn": "A piece of technology",
+      "titleZh": "科技产品",
+      "summary": "物品题超高频",
+      "questions": [],
+      "cueCard": "Describe a piece of technology you find useful.\nYou should say:\n- what it is\n- how you got it\n- how you use it\n- and explain why it is useful",
+      "part3": [
+        "Has technology made life better?",
+        "Do older people use technology?",
+        "Should children use gadgets?",
+        "What technology will appear in future?"
+      ],
+      "tips": "说 function + impact on daily life",
+      "keywords": [
+        "gadget",
+        "user-friendly",
+        "efficient",
+        "upgrade",
+        "reliable"
+      ]
+    },
+    {
+      "part": "Part 2",
+      "tag": "保留",
+      "titleEn": "An important family item",
+      "titleZh": "家庭重要物品",
+      "summary": "物品+情感题",
+      "questions": [],
+      "cueCard": "Describe an important item in your family.\nYou should say:\n- what it is\n- how long your family has had it\n- why it is important\n- and explain how you feel about it",
+      "part3": [
+        "Do people keep old things?",
+        "Why do people buy luxury items?",
+        "Are memories more important than things?",
+        "Do families share items?"
+      ],
+      "tips": "强调 sentimental value",
+      "keywords": [
+        "heirloom",
+        "sentimental",
+        "precious",
+        "hand down",
+        "reminder"
+      ]
+    },
+    {
+      "part": "Part 2",
+      "tag": "保留",
+      "titleEn": "A short-term job",
+      "titleZh": "短期工作",
+      "summary": "经历题：兼职/短期工",
+      "questions": [],
+      "cueCard": "Describe a short-term job you have done.\nYou should say:\n- what the job was\n- where you did it\n- what you learned\n- and explain how you felt about it",
+      "part3": [
+        "Should students work part-time?",
+        "What jobs are popular among young people?",
+        "Is job stability important?",
+        "How has work culture changed?"
+      ],
+      "tips": "说 skills learned 和 challenge",
+      "keywords": [
+        "part-time",
+        "internship",
+        "deadline",
+        "responsibility",
+        "income"
+      ]
+    },
+    {
+      "part": "Part 2",
+      "tag": "保留",
+      "titleEn": "A useful app",
+      "titleZh": "手机应用程序",
+      "summary": "物品/科技题",
+      "questions": [],
+      "cueCard": "Describe a mobile app that is useful to you.\nYou should say:\n- what the app is\n- how you use it\n- how often you use it\n- and explain why it is useful",
+      "part3": [
+        "Do apps make people lazy?",
+        "Are paid apps worth it?",
+        "How do apps collect data?",
+        "Will apps replace websites?"
+      ],
+      "tips": "说 features + frequency of use",
+      "keywords": [
+        "download",
+        "interface",
+        "efficient",
+        "notification",
+        "subscription"
+      ]
+    },
+    {
+      "part": "Part 2",
+      "tag": "保留",
+      "titleEn": "A plan that changed",
+      "titleZh": "临时变动的计划",
+      "summary": "事件题：plan B",
+      "questions": [],
+      "cueCard": "Describe a plan you had to change at the last minute.\nYou should say:\n- what the plan was\n- why it changed\n- what you did instead\n- and explain how you felt",
+      "part3": [
+        "Why do plans change?",
+        "Is it good to plan everything?",
+        "How do people react to change?",
+        "Should people be flexible?"
+      ],
+      "tips": "用 originally… but… 结构",
+      "keywords": [
+        "postpone",
+        " reschedule",
+        "unexpected",
+        "adapt",
+        "backup plan"
+      ]
+    },
+    {
+      "part": "Part 2",
+      "tag": "保留",
+      "titleEn": "An interesting video",
+      "titleZh": "有趣视频",
+      "summary": "媒体题",
+      "questions": [],
+      "cueCard": "Describe an interesting video you watched recently.\nYou should say:\n- what the video was about\n- where you watched it\n- who you watched it with\n- and explain why it was interesting",
+      "part3": [
+        "Why are videos popular?",
+        "Do videos replace books?",
+        "Should children watch videos?",
+        "How do videos influence opinions?"
+      ],
+      "tips": "说 content、platform、why memorable",
+      "keywords": [
+        "viral",
+        "documentary",
+        "informative",
+        "binge",
+        "share"
+      ]
+    },
+    {
+      "part": "Part 2",
+      "tag": "保留",
+      "titleEn": "A new law",
+      "titleZh": "最新法律",
+      "summary": "社会/policy 题",
+      "questions": [],
+      "cueCard": "Describe a new law you think is good.\nYou should say:\n- what the law is\n- when it was introduced\n- what it aims to do\n- and explain why you support it",
+      "part3": [
+        "Why do governments make new laws?",
+        "Should citizens follow all laws?",
+        "How are laws enforced?",
+        "Can laws change behaviour?"
+      ],
+      "tips": "选 familiar law，说 purpose + opinion",
+      "keywords": [
+        "regulation",
+        "enforce",
+        "legislation",
+        "controversial",
+        "effective"
+      ]
+    }
+  ]
+}

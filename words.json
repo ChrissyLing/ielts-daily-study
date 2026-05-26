@@ -1,0 +1,3881 @@
+{
+  "listening": [
+    {
+      "word": "lecture",
+      "pos": "n.",
+      "meaning": "讲座；大学课堂讲授",
+      "examReason": "Section 4 学术场景高频，课程安排题常考",
+      "mistake": "与 seminar 混淆；连读时尾音易弱读"
+    },
+    {
+      "word": "seminar",
+      "pos": "n.",
+      "meaning": "研讨会；小班讨论课",
+      "examReason": "Section 3 学生讨论作业/项目必出现",
+      "mistake": "重音在首音节 SEM-i-nar"
+    },
+    {
+      "word": "assignment",
+      "pos": "n.",
+      "meaning": "作业；任务",
+      "examReason": "校园场景核心词，deadline 题高频",
+      "mistake": "双 s 双 n；口语常缩读"
+    },
+    {
+      "word": "deadline",
+      "pos": "n.",
+      "meaning": "截止日期",
+      "examReason": "Section 3 时间表达几乎必考",
+      "mistake": "勿与 dateline 混淆"
+    },
+    {
+      "word": "tutorial",
+      "pos": "n.",
+      "meaning": "辅导课；个别指导",
+      "examReason": "英国大学场景特有词汇",
+      "mistake": "与 lecture 层级不同"
+    },
+    {
+      "word": "enrollment",
+      "pos": "n.",
+      "meaning": "注册入学；选课",
+      "examReason": "入学流程听力常考",
+      "mistake": "英式拼写 enrolment"
+    },
+    {
+      "word": "scholarship",
+      "pos": "n.",
+      "meaning": "奖学金",
+      "examReason": "费用、资助话题高频",
+      "mistake": "与 fellowship 范围不同"
+    },
+    {
+      "word": "campus",
+      "pos": "n.",
+      "meaning": "校园",
+      "examReason": "地图题、设施介绍常考",
+      "mistake": "复数 campuses"
+    },
+    {
+      "word": "faculty",
+      "pos": "n.",
+      "meaning": "院系；全体教员",
+      "examReason": "大学结构题常出现",
+      "mistake": "美式可指全体教授"
+    },
+    {
+      "word": "accommodation",
+      "pos": "n.",
+      "meaning": "住宿",
+      "examReason": "租房场景超高频，拼写重灾区",
+      "mistake": "双 c 双 m，听力 Section 1 常填空"
+    },
+    {
+      "word": "reservation",
+      "pos": "n.",
+      "meaning": "预订；预约",
+      "examReason": "酒店机票场景必考",
+      "mistake": "与 preservation 发音相近"
+    },
+    {
+      "word": "itinerary",
+      "pos": "n.",
+      "meaning": "行程；旅行计划",
+      "examReason": "旅游听力核心词",
+      "mistake": "拼写 itin- 易错"
+    },
+    {
+      "word": "departure",
+      "pos": "n.",
+      "meaning": "出发",
+      "examReason": "机场广播、时刻表常考",
+      "mistake": "与 arrival 成对记忆"
+    },
+    {
+      "word": "arrival",
+      "pos": "n.",
+      "meaning": "到达",
+      "examReason": "交通场景高频",
+      "mistake": "拼写双 r"
+    },
+    {
+      "word": "platform",
+      "pos": "n.",
+      "meaning": "站台；平台",
+      "examReason": "Section 1 数字+站台组合题",
+      "mistake": "与 plateform 无关"
+    },
+    {
+      "word": "terminal",
+      "pos": "n.",
+      "meaning": "航站楼；终点站",
+      "examReason": "机场/公交场景",
+      "mistake": "形容词表「末期」义不同"
+    },
+    {
+      "word": "conductor",
+      "pos": "n.",
+      "meaning": "售票员；列车员",
+      "examReason": "交通场景指工作人员",
+      "mistake": "阅读可指指挥/导体"
+    },
+    {
+      "word": "fare",
+      "pos": "n.",
+      "meaning": "票价",
+      "examReason": "问价格必考词",
+      "mistake": "与 fair 同音异义"
+    },
+    {
+      "word": "destination",
+      "pos": "n.",
+      "meaning": "目的地",
+      "examReason": "路线、导航话题高频",
+      "mistake": "重音 desti-NATION"
+    },
+    {
+      "word": "prescription",
+      "pos": "n.",
+      "meaning": "处方",
+      "examReason": "医疗场景 Section 1/2 常考",
+      "mistake": "pre- 前缀，p 不发音"
+    },
+    {
+      "word": "symptom",
+      "pos": "n.",
+      "meaning": "症状",
+      "examReason": "看病流程核心词",
+      "mistake": "复数 symptoms"
+    },
+    {
+      "word": "diagnosis",
+      "pos": "n.",
+      "meaning": "诊断",
+      "examReason": "医疗学术词汇",
+      "mistake": "复数 diagnoses"
+    },
+    {
+      "word": "appointment",
+      "pos": "n.",
+      "meaning": "预约",
+      "examReason": "挂号场景超高频",
+      "mistake": "双 p 双 t"
+    },
+    {
+      "word": "surgeon",
+      "pos": "n.",
+      "meaning": "外科医生",
+      "examReason": "职业类填空",
+      "mistake": "与 surgery 区分"
+    },
+    {
+      "word": "clinic",
+      "pos": "n.",
+      "meaning": "诊所",
+      "examReason": "医疗场景基础词",
+      "mistake": "规模小于 hospital"
+    },
+    {
+      "word": "vaccination",
+      "pos": "n.",
+      "meaning": "疫苗接种",
+      "examReason": "健康类话题近年增多",
+      "mistake": "注意 -cin- 拼写"
+    },
+    {
+      "word": "allergy",
+      "pos": "n.",
+      "meaning": "过敏",
+      "examReason": "个人健康信息常考",
+      "mistake": "形容词 allergic"
+    },
+    {
+      "word": "insurance",
+      "pos": "n.",
+      "meaning": "保险",
+      "examReason": "医疗/旅行场景",
+      "mistake": "ensure / insure 辨析"
+    },
+    {
+      "word": "recovery",
+      "pos": "n.",
+      "meaning": "康复",
+      "examReason": "术后、治疗话题",
+      "mistake": "动词 recover"
+    },
+    {
+      "word": "receipt",
+      "pos": "n.",
+      "meaning": "收据",
+      "examReason": "购物退款场景",
+      "mistake": "p 不发音，勿与 recipe 混"
+    },
+    {
+      "word": "refund",
+      "pos": "n./v.",
+      "meaning": "退款",
+      "examReason": "投诉、退换货必考",
+      "mistake": "重音 re-FUND"
+    },
+    {
+      "word": "discount",
+      "pos": "n.",
+      "meaning": "折扣",
+      "examReason": "价格计算题常考",
+      "mistake": "counter discount 搭配"
+    },
+    {
+      "word": "membership",
+      "pos": "n.",
+      "meaning": "会员资格",
+      "examReason": "健身房、俱乐部场景",
+      "mistake": "member 词族"
+    },
+    {
+      "word": "catalogue",
+      "pos": "n.",
+      "meaning": "目录（英式）",
+      "examReason": "购物、图书馆场景",
+      "mistake": "美式 catalog"
+    },
+    {
+      "word": "installment",
+      "pos": "n.",
+      "meaning": "分期付款",
+      "examReason": "付款方式话题",
+      "mistake": "英式 instalment"
+    },
+    {
+      "word": "warranty",
+      "pos": "n.",
+      "meaning": "保修；质保",
+      "examReason": "电子产品售后",
+      "mistake": "与 guarantee 近义"
+    },
+    {
+      "word": "complaint",
+      "pos": "n.",
+      "meaning": "投诉",
+      "examReason": "客服场景高频",
+      "mistake": "complain / complaint"
+    },
+    {
+      "word": "inquiry",
+      "pos": "n.",
+      "meaning": "询问（英式）",
+      "examReason": "信息咨询场景",
+      "mistake": "美式 inquiry/enquiry"
+    },
+    {
+      "word": "subscription",
+      "pos": "n.",
+      "meaning": "订阅",
+      "examReason": "杂志、流媒体场景",
+      "mistake": "subscribe 词族"
+    },
+    {
+      "word": "interview",
+      "pos": "n./v.",
+      "meaning": "面试",
+      "examReason": "求职 Section 2/3 核心",
+      "mistake": "与 review 部分音似"
+    },
+    {
+      "word": "applicant",
+      "pos": "n.",
+      "meaning": "申请人",
+      "examReason": "招聘场景",
+      "mistake": "application 词族"
+    },
+    {
+      "word": "qualification",
+      "pos": "n.",
+      "meaning": "资格；学历",
+      "examReason": "CV 话题必考",
+      "mistake": "拼写较长易漏 -ic-"
+    },
+    {
+      "word": "reference",
+      "pos": "n.",
+      "meaning": "推荐信",
+      "examReason": "求职流程",
+      "mistake": "referee 指推荐人"
+    },
+    {
+      "word": "probation",
+      "pos": "n.",
+      "meaning": "试用期",
+      "examReason": "工作条款话题",
+      "mistake": "probation period 固定搭配"
+    },
+    {
+      "word": "promotion",
+      "pos": "n.",
+      "meaning": "晋升；促销",
+      "examReason": "多义词需看语境",
+      "mistake": "promote 动词"
+    },
+    {
+      "word": "resignation",
+      "pos": "n.",
+      "meaning": "辞职",
+      "examReason": "职场变动话题",
+      "mistake": "resign 动词"
+    },
+    {
+      "word": "colleague",
+      "pos": "n.",
+      "meaning": "同事",
+      "examReason": "工作环境描述",
+      "mistake": "拼写 -ea-"
+    },
+    {
+      "word": "supervisor",
+      "pos": "n.",
+      "meaning": "主管；导师",
+      "examReason": "学术/职场场景",
+      "mistake": "supervise 词族"
+    },
+    {
+      "word": "overtime",
+      "pos": "n.",
+      "meaning": "加班",
+      "examReason": "工作条件话题",
+      "mistake": "不可数名词"
+    },
+    {
+      "word": "orientation",
+      "pos": "n.",
+      "meaning": "迎新周；定位",
+      "examReason": "留学场景高频",
+      "mistake": "orient 动词"
+    },
+    {
+      "word": "brochure",
+      "pos": "n.",
+      "meaning": "小册子",
+      "examReason": "旅游咨询 Section 1",
+      "mistake": "拼写 -chure"
+    },
+    {
+      "word": "excursion",
+      "pos": "n.",
+      "meaning": "短途旅行",
+      "examReason": "旅行套餐听力",
+      "mistake": "比 trip 更正式"
+    },
+    {
+      "word": "luggage",
+      "pos": "n.",
+      "meaning": "行李",
+      "examReason": "机场场景",
+      "mistake": "不可数；a piece of luggage"
+    },
+    {
+      "word": "passport",
+      "pos": "n.",
+      "meaning": "护照",
+      "examReason": "出入境填空",
+      "mistake": "与 password 完全不同"
+    },
+    {
+      "word": "visa",
+      "pos": "n.",
+      "meaning": "签证",
+      "examReason": "留学旅游手续",
+      "mistake": "发音 /ˈviːzə/"
+    },
+    {
+      "word": "currency",
+      "pos": "n.",
+      "meaning": "货币",
+      "examReason": "换汇场景",
+      "mistake": "current / currency 辨析"
+    },
+    {
+      "word": "exchange rate",
+      "pos": "n. phr.",
+      "meaning": "汇率",
+      "examReason": "Section 1 数字填空",
+      "mistake": "三个词连读弱读"
+    },
+    {
+      "word": "deposit",
+      "pos": "n./v.",
+      "meaning": "押金；定金",
+      "examReason": "租房订房必考",
+      "mistake": "动词表「存放」"
+    },
+    {
+      "word": "tenant",
+      "pos": "n.",
+      "meaning": "租户",
+      "examReason": "租房场景",
+      "mistake": "与 landlord 对应"
+    },
+    {
+      "word": "landlord",
+      "pos": "n.",
+      "meaning": "房东",
+      "examReason": "住宿话题",
+      "mistake": "landlady 女房东"
+    },
+    {
+      "word": "utilities",
+      "pos": "n.",
+      "meaning": "水电费",
+      "examReason": "租房账单",
+      "mistake": "复数形式"
+    },
+    {
+      "word": "inventory",
+      "pos": "n.",
+      "meaning": "物品清单",
+      "examReason": "租房检查场景",
+      "mistake": "商业语境指库存"
+    },
+    {
+      "word": "refurbishment",
+      "pos": "n.",
+      "meaning": "翻新；装修",
+      "examReason": "房屋维修话题",
+      "mistake": "refurbish 动词"
+    },
+    {
+      "word": "municipal",
+      "pos": "adj.",
+      "meaning": "市政的",
+      "examReason": "城市服务听力",
+      "mistake": "municipality 名词"
+    },
+    {
+      "word": "council",
+      "pos": "n.",
+      "meaning": "委员会；市政会",
+      "examReason": "英国行政场景",
+      "mistake": "local council 固定搭配"
+    },
+    {
+      "word": "certificate",
+      "pos": "n.",
+      "meaning": "证书",
+      "examReason": "课程完成、资格场景",
+      "mistake": "certify / certification"
+    },
+    {
+      "word": "workshop",
+      "pos": "n.",
+      "meaning": "工作坊；车间",
+      "examReason": "培训、手工艺场景",
+      "mistake": "与 seminar 不同"
+    },
+    {
+      "word": "auditorium",
+      "pos": "n.",
+      "meaning": "礼堂",
+      "examReason": "校园设施介绍",
+      "mistake": "拼写 -orium"
+    },
+    {
+      "word": "laboratory",
+      "pos": "n.",
+      "meaning": "实验室",
+      "examReason": "科学课程场景",
+      "mistake": "口语常缩读 lab"
+    },
+    {
+      "word": "dissertation",
+      "pos": "n.",
+      "meaning": "学位论文",
+      "examReason": "研究生场景",
+      "mistake": "与 thesis 近义"
+    },
+    {
+      "word": "plagiarism",
+      "pos": "n.",
+      "meaning": "抄袭",
+      "examReason": "学术诚信话题",
+      "mistake": "plagiarise 动词"
+    },
+    {
+      "word": "extension",
+      "pos": "n.",
+      "meaning": "延期；分机",
+      "examReason": "assignment extension 常考",
+      "mistake": "extend 动词"
+    },
+    {
+      "word": "attendance",
+      "pos": "n.",
+      "meaning": "出勤",
+      "examReason": "课程要求话题",
+      "mistake": "attend / attendance"
+    },
+    {
+      "word": "curriculum",
+      "pos": "n.",
+      "meaning": "课程设置",
+      "examReason": "学术管理场景",
+      "mistake": "复数 curricula"
+    },
+    {
+      "word": "compulsory",
+      "pos": "adj.",
+      "meaning": "必修的；强制的",
+      "examReason": "选课话题",
+      "mistake": "与 optional 反义"
+    },
+    {
+      "word": "optional",
+      "pos": "adj.",
+      "meaning": "选修的",
+      "examReason": "选课话题",
+      "mistake": "option / optional"
+    },
+    {
+      "word": "infrastructure",
+      "pos": "n.",
+      "meaning": "基础设施",
+      "examReason": "城市发展听力",
+      "mistake": "不可数常见"
+    },
+    {
+      "word": "renovation",
+      "pos": "n.",
+      "meaning": "翻新",
+      "examReason": "建筑维修场景",
+      "mistake": "renovate 动词"
+    },
+    {
+      "word": "demolition",
+      "pos": "n.",
+      "meaning": "拆除",
+      "examReason": "城市改造话题",
+      "mistake": "demolish 动词"
+    },
+    {
+      "word": "heritage",
+      "pos": "n.",
+      "meaning": "遗产",
+      "examReason": "文化旅游场景",
+      "mistake": "heritage site 搭配"
+    },
+    {
+      "word": "exhibition",
+      "pos": "n.",
+      "meaning": "展览",
+      "examReason": "博物馆场景",
+      "mistake": "exhibit 动词/名词"
+    },
+    {
+      "word": "audience",
+      "pos": "n.",
+      "meaning": "观众；听众",
+      "examReason": "活动安排场景",
+      "mistake": "单复数同形"
+    },
+    {
+      "word": "rehearsal",
+      "pos": "n.",
+      "meaning": "排练",
+      "examReason": "演出、活动话题",
+      "mistake": "rehearse 动词"
+    },
+    {
+      "word": "venue",
+      "pos": "n.",
+      "meaning": "场地",
+      "examReason": "活动信息填空",
+      "mistake": "法语借词"
+    },
+    {
+      "word": "catering",
+      "pos": "n.",
+      "meaning": "餐饮供应",
+      "examReason": "活动、婚礼场景",
+      "mistake": "cater 动词"
+    },
+    {
+      "word": "nutrition",
+      "pos": "n.",
+      "meaning": "营养",
+      "examReason": "健康讲座场景",
+      "mistake": "nutrient / nutritious"
+    },
+    {
+      "word": "calorie",
+      "pos": "n.",
+      "meaning": "卡路里",
+      "examReason": "饮食健康话题",
+      "mistake": "拼写 -orie"
+    },
+    {
+      "word": "vegetarian",
+      "pos": "n./adj.",
+      "meaning": "素食者",
+      "examReason": "饮食偏好场景",
+      "mistake": "vegetarianism"
+    },
+    {
+      "word": "allergic",
+      "pos": "adj.",
+      "meaning": "过敏的",
+      "examReason": "医疗表格填空",
+      "mistake": "be allergic to 搭配"
+    },
+    {
+      "word": "slot",
+      "pos": "n.",
+      "meaning": "时段；空位",
+      "examReason": "预约场景",
+      "mistake": "与 spot 区分"
+    },
+    {
+      "word": "fortnight",
+      "pos": "n.",
+      "meaning": "两星期（英式）",
+      "examReason": "时间表达",
+      "mistake": "for+night"
+    },
+    {
+      "word": "receptionist",
+      "pos": "n.",
+      "meaning": "前台接待",
+      "examReason": "酒店场景",
+      "mistake": "reception"
+    },
+    {
+      "word": "laundry",
+      "pos": "n.",
+      "meaning": "洗衣店",
+      "examReason": "住宿服务",
+      "mistake": "不可数/可数"
+    },
+    {
+      "word": "check-in",
+      "pos": "n.",
+      "meaning": "入住登记",
+      "examReason": "机场酒店",
+      "mistake": "check out"
+    },
+    {
+      "word": "boarding pass",
+      "pos": "n.",
+      "meaning": "登机牌",
+      "examReason": "机场",
+      "mistake": "boarding"
+    },
+    {
+      "word": "customs",
+      "pos": "n.",
+      "meaning": "海关",
+      "examReason": "出入境",
+      "mistake": "custom不同义"
+    },
+    {
+      "word": "immigration",
+      "pos": "n.",
+      "meaning": "入境处",
+      "examReason": "机场",
+      "mistake": "immigrant"
+    },
+    {
+      "word": "layover",
+      "pos": "n.",
+      "meaning": "中转停留",
+      "examReason": "航班",
+      "mistake": "stopover"
+    },
+    {
+      "word": "souvenir",
+      "pos": "n.",
+      "meaning": "纪念品",
+      "examReason": "旅游",
+      "mistake": "/ˌsuːvəˈnɪə/"
+    },
+    {
+      "word": "guided tour",
+      "pos": "n.",
+      "meaning": "导游游览",
+      "examReason": "旅行团",
+      "mistake": "guide"
+    },
+    {
+      "word": "audio guide",
+      "pos": "n.",
+      "meaning": "语音导览",
+      "examReason": "博物馆",
+      "mistake": "复合词"
+    },
+    {
+      "word": "registration",
+      "pos": "n.",
+      "meaning": "登记",
+      "examReason": "活动课程",
+      "mistake": "register"
+    },
+    {
+      "word": "syllabus",
+      "pos": "n.",
+      "meaning": "教学大纲",
+      "examReason": "学术",
+      "mistake": "syllabuses"
+    },
+    {
+      "word": "transcript",
+      "pos": "n.",
+      "meaning": "成绩单",
+      "examReason": "留学",
+      "mistake": "transcription不同"
+    },
+    {
+      "word": "graduation",
+      "pos": "n.",
+      "meaning": "毕业",
+      "examReason": "校园",
+      "mistake": "graduate"
+    },
+    {
+      "word": "alumni",
+      "pos": "n.",
+      "meaning": "校友（复数）",
+      "examReason": "大学",
+      "mistake": "alumnus"
+    },
+    {
+      "word": "dormitory",
+      "pos": "n.",
+      "meaning": "宿舍",
+      "examReason": "住宿",
+      "mistake": "dorm"
+    },
+    {
+      "word": "cafeteria",
+      "pos": "n.",
+      "meaning": "自助餐厅",
+      "examReason": "校园",
+      "mistake": "canteen英式"
+    },
+    {
+      "word": "overdue",
+      "pos": "adj.",
+      "meaning": "逾期的",
+      "examReason": "借书",
+      "mistake": "due date"
+    },
+    {
+      "word": "field trip",
+      "pos": "n.",
+      "meaning": "实地考察",
+      "examReason": "学校",
+      "mistake": "复合词"
+    },
+    {
+      "word": "mentor",
+      "pos": "n.",
+      "meaning": "导师",
+      "examReason": "学术",
+      "mistake": "mentorship"
+    },
+    {
+      "word": "thesis",
+      "pos": "n.",
+      "meaning": "论文",
+      "examReason": "研究生",
+      "mistake": "dissertation"
+    },
+    {
+      "word": "bibliography",
+      "pos": "n.",
+      "meaning": "参考书目",
+      "examReason": "学术",
+      "mistake": "reference list"
+    }
+  ],
+  "reading": [
+    {
+      "word": "hypothesis",
+      "pos": "n.",
+      "meaning": "假设；假说",
+      "examReason": "学术阅读开篇必见",
+      "mistake": "复数 hypotheses"
+    },
+    {
+      "word": "phenomenon",
+      "pos": "n.",
+      "meaning": "现象",
+      "examReason": "科普类文章核心",
+      "mistake": "复数 phenomena"
+    },
+    {
+      "word": "correlation",
+      "pos": "n.",
+      "meaning": "相关性",
+      "examReason": "科研类文章",
+      "mistake": "correlate 动词"
+    },
+    {
+      "word": "methodology",
+      "pos": "n.",
+      "meaning": "方法论",
+      "examReason": "研究类文章结构词",
+      "mistake": "method 词族"
+    },
+    {
+      "word": "empirical",
+      "pos": "adj.",
+      "meaning": "实证的",
+      "examReason": "学术阅读高频形容词",
+      "mistake": "与 imperial 形近"
+    },
+    {
+      "word": "paradigm",
+      "pos": "n.",
+      "meaning": "范式",
+      "examReason": "科学哲学类阅读",
+      "mistake": "发音 /ˈpærədaɪm/"
+    },
+    {
+      "word": "inference",
+      "pos": "n.",
+      "meaning": "推断",
+      "examReason": "判断题/推理题核心",
+      "mistake": "infer 动词"
+    },
+    {
+      "word": "variable",
+      "pos": "n./adj.",
+      "meaning": "变量",
+      "examReason": "实验类文章",
+      "mistake": "invariable 反义"
+    },
+    {
+      "word": "statistic",
+      "pos": "n.",
+      "meaning": "统计数据",
+      "examReason": "图表类文章",
+      "mistake": "statistics 表学科"
+    },
+    {
+      "word": "analysis",
+      "pos": "n.",
+      "meaning": "分析",
+      "examReason": "摘要题高频",
+      "mistake": "analyse/analyze"
+    },
+    {
+      "word": "biodiversity",
+      "pos": "n.",
+      "meaning": "生物多样性",
+      "examReason": "环境类必考",
+      "mistake": "bio- 构词"
+    },
+    {
+      "word": "ecosystem",
+      "pos": "n.",
+      "meaning": "生态系统",
+      "examReason": "环保阅读超高频",
+      "mistake": "eco- 系列"
+    },
+    {
+      "word": "sustainable",
+      "pos": "adj.",
+      "meaning": "可持续的",
+      "examReason": "环境政策类必背",
+      "mistake": "sustainability 名词"
+    },
+    {
+      "word": "deforestation",
+      "pos": "n.",
+      "meaning": "滥伐森林",
+      "examReason": "环境因果题",
+      "mistake": "de- + forest"
+    },
+    {
+      "word": "emission",
+      "pos": "n.",
+      "meaning": "排放",
+      "examReason": "气候变化话题",
+      "mistake": "emit 动词"
+    },
+    {
+      "word": "renewable",
+      "pos": "adj.",
+      "meaning": "可再生的",
+      "examReason": "能源类阅读",
+      "mistake": "renewable energy"
+    },
+    {
+      "word": "conservation",
+      "pos": "n.",
+      "meaning": "保护",
+      "examReason": "资源/动物保护",
+      "mistake": "与 preservation 辨析"
+    },
+    {
+      "word": "habitat",
+      "pos": "n.",
+      "meaning": "栖息地",
+      "examReason": "动物保护话题",
+      "mistake": "不可数常见"
+    },
+    {
+      "word": "pollution",
+      "pos": "n.",
+      "meaning": "污染",
+      "examReason": "环境类基础词",
+      "mistake": "pollutant 污染物"
+    },
+    {
+      "word": "extinction",
+      "pos": "n.",
+      "meaning": "灭绝",
+      "examReason": "物种保护因果链",
+      "mistake": "extinct 形容词"
+    },
+    {
+      "word": "archaeology",
+      "pos": "n.",
+      "meaning": "考古学",
+      "examReason": "历史类文章",
+      "mistake": "archaeological"
+    },
+    {
+      "word": "civilization",
+      "pos": "n.",
+      "meaning": "文明",
+      "examReason": "历史类阅读",
+      "mistake": "英式 civilisation"
+    },
+    {
+      "word": "artifact",
+      "pos": "n.",
+      "meaning": "人工制品（美式）",
+      "examReason": "博物馆类阅读",
+      "mistake": "英式 artefact"
+    },
+    {
+      "word": "excavation",
+      "pos": "n.",
+      "meaning": "挖掘",
+      "examReason": "考古话题",
+      "mistake": "excavate 动词"
+    },
+    {
+      "word": "dynasty",
+      "pos": "n.",
+      "meaning": "朝代",
+      "examReason": "中国历史类阅读",
+      "mistake": "复数 dynasties"
+    },
+    {
+      "word": "monument",
+      "pos": "n.",
+      "meaning": "纪念碑",
+      "examReason": "文化遗产话题",
+      "mistake": "monumental 形容词"
+    },
+    {
+      "word": "heritage",
+      "pos": "n.",
+      "meaning": "遗产",
+      "examReason": "文化旅游阅读",
+      "mistake": "heritage site"
+    },
+    {
+      "word": "chronicle",
+      "pos": "n./v.",
+      "meaning": "编年史；记录",
+      "examReason": "历史叙事类",
+      "mistake": "chronological 形容词"
+    },
+    {
+      "word": "inscription",
+      "pos": "n.",
+      "meaning": "铭文",
+      "examReason": "考古细节题",
+      "mistake": "inscribe 动词"
+    },
+    {
+      "word": "expedition",
+      "pos": "n.",
+      "meaning": "远征；考察",
+      "examReason": "探索类文章",
+      "mistake": "expedition team"
+    },
+    {
+      "word": "democracy",
+      "pos": "n.",
+      "meaning": "民主",
+      "examReason": "政治类阅读",
+      "mistake": "democratic 形容词"
+    },
+    {
+      "word": "legislation",
+      "pos": "n.",
+      "meaning": "立法",
+      "examReason": "法律政策类",
+      "mistake": "legislate / legislative"
+    },
+    {
+      "word": "constitution",
+      "pos": "n.",
+      "meaning": "宪法",
+      "examReason": "政治制度话题",
+      "mistake": "constitutional"
+    },
+    {
+      "word": "bureaucracy",
+      "pos": "n.",
+      "meaning": "官僚体制",
+      "examReason": "政府类文章",
+      "mistake": "bureaucratic"
+    },
+    {
+      "word": "sovereignty",
+      "pos": "n.",
+      "meaning": "主权",
+      "examReason": "国际关系阅读",
+      "mistake": "sovereign 形容词"
+    },
+    {
+      "word": "referendum",
+      "pos": "n.",
+      "meaning": "全民公投",
+      "examReason": "政治新闻类",
+      "mistake": "复数 referendums/referenda"
+    },
+    {
+      "word": "amendment",
+      "pos": "n.",
+      "meaning": "修正案",
+      "examReason": "法律类阅读",
+      "mistake": "amend 动词"
+    },
+    {
+      "word": "jurisdiction",
+      "pos": "n.",
+      "meaning": "司法权；管辖范围",
+      "examReason": "法律类文章",
+      "mistake": "juris- 词根"
+    },
+    {
+      "word": "advocate",
+      "pos": "n./v.",
+      "meaning": "倡导者；提倡",
+      "examReason": "多词性常考",
+      "mistake": "名词重音 ADV-o-cate"
+    },
+    {
+      "word": "sanction",
+      "pos": "n./v.",
+      "meaning": "制裁；批准",
+      "examReason": "一词多义",
+      "mistake": "语境判断褒贬"
+    },
+    {
+      "word": "innovation",
+      "pos": "n.",
+      "meaning": "创新",
+      "examReason": "科技经济类",
+      "mistake": "innovative 形容词"
+    },
+    {
+      "word": "automation",
+      "pos": "n.",
+      "meaning": "自动化",
+      "examReason": "工业科技阅读",
+      "mistake": "automate 动词"
+    },
+    {
+      "word": "algorithm",
+      "pos": "n.",
+      "meaning": "算法",
+      "examReason": "AI 类文章增多",
+      "mistake": "拼写 -thm 结尾"
+    },
+    {
+      "word": "encryption",
+      "pos": "n.",
+      "meaning": "加密",
+      "examReason": "网络安全话题",
+      "mistake": "encrypt 动词"
+    },
+    {
+      "word": "prototype",
+      "pos": "n.",
+      "meaning": "原型",
+      "examReason": "产品研发类",
+      "mistake": "proto- 前缀"
+    },
+    {
+      "word": "infrastructure",
+      "pos": "n.",
+      "meaning": "基础设施",
+      "examReason": "城市发展阅读",
+      "mistake": "不可数"
+    },
+    {
+      "word": "bandwidth",
+      "pos": "n.",
+      "meaning": "带宽",
+      "examReason": "网络技术类",
+      "mistake": "复合词"
+    },
+    {
+      "word": "cybersecurity",
+      "pos": "n.",
+      "meaning": "网络安全",
+      "examReason": "科技政策类",
+      "mistake": "cyber- 前缀"
+    },
+    {
+      "word": "artificial",
+      "pos": "adj.",
+      "meaning": "人工的",
+      "examReason": "AI 话题核心",
+      "mistake": "artificial intelligence"
+    },
+    {
+      "word": "virtual",
+      "pos": "adj.",
+      "meaning": "虚拟的",
+      "examReason": "数字时代阅读",
+      "mistake": "virtually 副词"
+    },
+    {
+      "word": "predominantly",
+      "pos": "adv.",
+      "meaning": "主要地",
+      "examReason": "数据描述类",
+      "mistake": "predominant 形容词"
+    },
+    {
+      "word": "significant",
+      "pos": "adj.",
+      "meaning": "显著的",
+      "examReason": "研究结果描述",
+      "mistake": "significance 名词"
+    },
+    {
+      "word": "substantial",
+      "pos": "adj.",
+      "meaning": "大量的",
+      "examReason": "程度描述高频",
+      "mistake": "与 subjective 区分"
+    },
+    {
+      "word": "fluctuate",
+      "pos": "v.",
+      "meaning": "波动",
+      "examReason": "图表趋势题",
+      "mistake": "fluctuation 名词"
+    },
+    {
+      "word": "plateau",
+      "pos": "n.",
+      "meaning": "高原；稳定期",
+      "examReason": "图表描述",
+      "mistake": "法语借词"
+    },
+    {
+      "word": "demographic",
+      "pos": "adj./n.",
+      "meaning": "人口的",
+      "examReason": "社会研究类",
+      "mistake": "demography"
+    },
+    {
+      "word": "urbanization",
+      "pos": "n.",
+      "meaning": "城市化",
+      "examReason": "社会变迁话题",
+      "mistake": "urban / rural 对比"
+    },
+    {
+      "word": "migration",
+      "pos": "n.",
+      "meaning": "迁移",
+      "examReason": "人口流动话题",
+      "mistake": "migrant / immigrant 辨析"
+    },
+    {
+      "word": "literacy",
+      "pos": "n.",
+      "meaning": "读写能力",
+      "examReason": "教育类阅读",
+      "mistake": "literacy rate"
+    },
+    {
+      "word": "cognitive",
+      "pos": "adj.",
+      "meaning": "认知的",
+      "examReason": "心理学类",
+      "mistake": "cognition 名词"
+    },
+    {
+      "word": "psychological",
+      "pos": "adj.",
+      "meaning": "心理的",
+      "examReason": "健康研究类",
+      "mistake": "psychology"
+    },
+    {
+      "word": "physiological",
+      "pos": "adj.",
+      "meaning": "生理的",
+      "examReason": "医学研究类",
+      "mistake": "与 psychological 区分"
+    },
+    {
+      "word": "genetic",
+      "pos": "adj.",
+      "meaning": "基因的",
+      "examReason": "生物类阅读",
+      "mistake": "genetics 名词"
+    },
+    {
+      "word": "mutation",
+      "pos": "n.",
+      "meaning": "突变",
+      "examReason": "生物进化话题",
+      "mistake": "mutate 动词"
+    },
+    {
+      "word": "evolution",
+      "pos": "n.",
+      "meaning": "进化",
+      "examReason": "生物类核心",
+      "mistake": "evolutionary"
+    },
+    {
+      "word": "agriculture",
+      "pos": "n.",
+      "meaning": "农业",
+      "examReason": "经济地理类",
+      "mistake": "agricultural"
+    },
+    {
+      "word": "irrigation",
+      "pos": "n.",
+      "meaning": "灌溉",
+      "examReason": "农业技术类",
+      "mistake": "irrigate 动词"
+    },
+    {
+      "word": "famine",
+      "pos": "n.",
+      "meaning": "饥荒",
+      "examReason": "历史社会类",
+      "mistake": "与 feast 对比记忆"
+    },
+    {
+      "word": "epidemic",
+      "pos": "n.",
+      "meaning": "流行病",
+      "examReason": "公共卫生类",
+      "mistake": "pandemic 全流行"
+    },
+    {
+      "word": "immunity",
+      "pos": "n.",
+      "meaning": "免疫力",
+      "examReason": "医学类阅读",
+      "mistake": "immune 形容词"
+    },
+    {
+      "word": "antibiotic",
+      "pos": "n.",
+      "meaning": "抗生素",
+      "examReason": "医疗话题",
+      "mistake": "anti- + bio-"
+    },
+    {
+      "word": "chronic",
+      "pos": "adj.",
+      "meaning": "慢性的",
+      "examReason": "疾病描述",
+      "mistake": "与 acute 反义"
+    },
+    {
+      "word": "acute",
+      "pos": "adj.",
+      "meaning": "急性的",
+      "examReason": "医学描述",
+      "mistake": "acute problem 也可指严重"
+    },
+    {
+      "word": "therapy",
+      "pos": "n.",
+      "meaning": "治疗",
+      "examReason": "医疗健康类",
+      "mistake": "therapist / therapeutic"
+    },
+    {
+      "word": "rehabilitation",
+      "pos": "n.",
+      "meaning": "康复",
+      "examReason": "医疗社会类",
+      "mistake": "rehab 口语缩写"
+    },
+    {
+      "word": "obesity",
+      "pos": "n.",
+      "meaning": "肥胖",
+      "examReason": "公共健康话题",
+      "mistake": "obese 形容词"
+    },
+    {
+      "word": "sedentary",
+      "pos": "adj.",
+      "meaning": "久坐的",
+      "examReason": "生活方式类",
+      "mistake": "sedentary lifestyle"
+    },
+    {
+      "word": "metabolism",
+      "pos": "n.",
+      "meaning": "新陈代谢",
+      "examReason": "健康科学类",
+      "mistake": "metabolic 形容词"
+    },
+    {
+      "word": "nutrient",
+      "pos": "n.",
+      "meaning": "营养素",
+      "examReason": "饮食健康类",
+      "mistake": "nutrition 名词"
+    },
+    {
+      "word": "supplement",
+      "pos": "n./v.",
+      "meaning": "补充剂；补充",
+      "examReason": "健康产品类",
+      "mistake": "dietary supplement"
+    },
+    {
+      "word": "placebo",
+      "pos": "n.",
+      "meaning": "安慰剂",
+      "examReason": "医学实验类",
+      "mistake": "placebo effect"
+    },
+    {
+      "word": "clinical",
+      "pos": "adj.",
+      "meaning": "临床的",
+      "examReason": "医学研究",
+      "mistake": "clinical trial"
+    },
+    {
+      "word": "peer review",
+      "pos": "n. phr.",
+      "meaning": "同行评审",
+      "examReason": "学术流程类",
+      "mistake": "research methodology"
+    },
+    {
+      "word": "journal",
+      "pos": "n.",
+      "meaning": "期刊",
+      "examReason": "学术出版类",
+      "mistake": "journal article"
+    },
+    {
+      "word": "citation",
+      "pos": "n.",
+      "meaning": "引用",
+      "examReason": "学术规范类",
+      "mistake": "cite 动词"
+    },
+    {
+      "word": "plagiarism",
+      "pos": "n.",
+      "meaning": "剽窃",
+      "examReason": "学术诚信",
+      "mistake": "plagiarise"
+    },
+    {
+      "word": "anthropology",
+      "pos": "n.",
+      "meaning": "人类学",
+      "examReason": "社会科学类",
+      "mistake": "anthropologist"
+    },
+    {
+      "word": "sociology",
+      "pos": "n.",
+      "meaning": "社会学",
+      "examReason": "社会研究类",
+      "mistake": "sociologist"
+    },
+    {
+      "word": "linguistic",
+      "pos": "adj.",
+      "meaning": "语言的",
+      "examReason": "语言类阅读",
+      "mistake": "linguistics"
+    },
+    {
+      "word": "bilingual",
+      "pos": "adj.",
+      "meaning": "双语的",
+      "examReason": "语言教育类",
+      "mistake": "multilingual"
+    },
+    {
+      "word": "dialect",
+      "pos": "n.",
+      "meaning": "方言",
+      "examReason": "语言学话题",
+      "mistake": "与 accent 区分"
+    },
+    {
+      "word": "indigenous",
+      "pos": "adj.",
+      "meaning": "本土的；原住民的",
+      "examReason": "文化保护类",
+      "mistake": "indigenous people"
+    },
+    {
+      "word": "colonial",
+      "pos": "adj.",
+      "meaning": "殖民的",
+      "examReason": "历史政治类",
+      "mistake": "colonize 动词"
+    },
+    {
+      "word": "industrialization",
+      "pos": "n.",
+      "meaning": "工业化",
+      "examReason": "经济史类",
+      "mistake": "industrial"
+    },
+    {
+      "word": "commodity",
+      "pos": "n.",
+      "meaning": "商品",
+      "examReason": "经济贸易类",
+      "mistake": "commodity price"
+    },
+    {
+      "word": "inflation",
+      "pos": "n.",
+      "meaning": "通货膨胀",
+      "examReason": "经济类必考",
+      "mistake": "inflate 动词"
+    },
+    {
+      "word": "recession",
+      "pos": "n.",
+      "meaning": "经济衰退",
+      "examReason": "宏观经济类",
+      "mistake": "economic recession"
+    },
+    {
+      "word": "entrepreneur",
+      "pos": "n.",
+      "meaning": "企业家",
+      "examReason": "商业类阅读",
+      "mistake": "法语借词拼写"
+    },
+    {
+      "word": "merger",
+      "pos": "n.",
+      "meaning": "合并",
+      "examReason": "商业新闻类",
+      "mistake": "merge 动词"
+    },
+    {
+      "word": "subsidy",
+      "pos": "n.",
+      "meaning": "补贴",
+      "examReason": "政策经济类",
+      "mistake": "subsidize 动词"
+    },
+    {
+      "word": "tariff",
+      "pos": "n.",
+      "meaning": "关税",
+      "examReason": "国际贸易类",
+      "mistake": "trade tariff"
+    },
+    {
+      "word": "quota",
+      "pos": "n.",
+      "meaning": "配额",
+      "examReason": "贸易政策类",
+      "mistake": "import quota"
+    },
+    {
+      "word": "monopoly",
+      "pos": "n.",
+      "meaning": "垄断",
+      "examReason": "经济理论类",
+      "mistake": "monopolize 动词"
+    },
+    {
+      "word": "privatization",
+      "pos": "n.",
+      "meaning": "私有化",
+      "examReason": "经济政策类",
+      "mistake": "privatize 动词"
+    },
+    {
+      "word": "deteriorate",
+      "pos": "v.",
+      "meaning": "恶化",
+      "examReason": "趋势描述题",
+      "mistake": "deterioration 名词"
+    },
+    {
+      "word": "exacerbate",
+      "pos": "v.",
+      "meaning": "加剧",
+      "examReason": "问题因果类",
+      "mistake": "注意拼写 ex-"
+    },
+    {
+      "word": "alleviate",
+      "pos": "v.",
+      "meaning": "缓解",
+      "examReason": "解决方案类",
+      "mistake": "alleviation 名词"
+    },
+    {
+      "word": "mitigate",
+      "pos": "v.",
+      "meaning": "减轻",
+      "examReason": "环境政策类",
+      "mistake": "mitigation 名词"
+    },
+    {
+      "word": "implement",
+      "pos": "v.",
+      "meaning": "实施",
+      "examReason": "政策类阅读",
+      "mistake": "implementation 名词"
+    },
+    {
+      "word": "compliance",
+      "pos": "n.",
+      "meaning": "合规",
+      "examReason": "法律监管类",
+      "mistake": "comply 动词"
+    },
+    {
+      "word": "regulation",
+      "pos": "n.",
+      "meaning": "法规",
+      "examReason": "政策类高频",
+      "mistake": "regulate / regulatory"
+    },
+    {
+      "word": "accountability",
+      "pos": "n.",
+      "meaning": "问责制",
+      "examReason": "公共管理类",
+      "mistake": "accountable 形容词"
+    },
+    {
+      "word": "transparency",
+      "pos": "n.",
+      "meaning": "透明度",
+      "examReason": "治理类话题",
+      "mistake": "transparent 形容词"
+    },
+    {
+      "word": "inequality",
+      "pos": "n.",
+      "meaning": "不平等",
+      "examReason": "社会议题类",
+      "mistake": "income inequality"
+    },
+    {
+      "word": "discrimination",
+      "pos": "n.",
+      "meaning": "歧视",
+      "examReason": "社会公平类",
+      "mistake": "discriminate 动词"
+    },
+    {
+      "word": "stereotype",
+      "pos": "n.",
+      "meaning": "刻板印象",
+      "examReason": "社会心理类",
+      "mistake": "stereotypical"
+    },
+    {
+      "word": "prejudice",
+      "pos": "n.",
+      "meaning": "偏见",
+      "examReason": "社会类阅读",
+      "mistake": "prejudiced 形容词"
+    },
+    {
+      "word": "assimilation",
+      "pos": "n.",
+      "meaning": "同化",
+      "examReason": "移民文化类",
+      "mistake": "assimilate 动词"
+    },
+    {
+      "word": "integration",
+      "pos": "n.",
+      "meaning": "融合",
+      "examReason": "社会政策类",
+      "mistake": "integrate 动词"
+    },
+    {
+      "word": "cohesion",
+      "pos": "n.",
+      "meaning": "凝聚力",
+      "examReason": "社会结构类",
+      "mistake": "cohesive 形容词"
+    },
+    {
+      "word": "fragmentation",
+      "pos": "n.",
+      "meaning": "碎片化",
+      "examReason": "社会趋势类",
+      "mistake": "fragment 动词"
+    },
+    {
+      "word": "polarization",
+      "pos": "n.",
+      "meaning": "两极化",
+      "examReason": "政治社会类",
+      "mistake": "polarize 动词"
+    },
+    {
+      "word": "consensus",
+      "pos": "n.",
+      "meaning": "共识",
+      "examReason": "政治讨论类",
+      "mistake": "reach a consensus"
+    },
+    {
+      "word": "controversy",
+      "pos": "n.",
+      "meaning": "争议",
+      "examReason": "观点类阅读",
+      "mistake": "controversial 形容词"
+    },
+    {
+      "word": "skepticism",
+      "pos": "n.",
+      "meaning": "怀疑态度",
+      "examReason": "观点态度类",
+      "mistake": "英式 scepticism"
+    },
+    {
+      "word": "ambiguity",
+      "pos": "n.",
+      "meaning": "歧义",
+      "examReason": "语言理解类",
+      "mistake": "ambiguous 形容词"
+    },
+    {
+      "word": "paraphrase",
+      "pos": "n./v.",
+      "meaning": "意译；改写",
+      "examReason": "阅读技巧核心",
+      "mistake": "Summary 题必用"
+    },
+    {
+      "word": "synonym",
+      "pos": "n.",
+      "meaning": "同义词",
+      "examReason": "阅读考点",
+      "mistake": "synonymous 形容词"
+    },
+    {
+      "word": "antonym",
+      "pos": "n.",
+      "meaning": "反义词",
+      "examReason": "词汇题",
+      "mistake": "opposite meaning"
+    },
+    {
+      "word": "connotation",
+      "pos": "n.",
+      "meaning": "隐含意义",
+      "examReason": "词汇深度题",
+      "mistake": "与 denotation 区分"
+    },
+    {
+      "word": "rhetoric",
+      "pos": "n.",
+      "meaning": "修辞",
+      "examReason": "演讲说服类",
+      "mistake": "rhetorical 形容词"
+    },
+    {
+      "word": "coherent",
+      "pos": "adj.",
+      "meaning": "连贯的",
+      "examReason": "写作评分标准词",
+      "mistake": "coherence 名词"
+    },
+    {
+      "word": "redundant",
+      "pos": "adj.",
+      "meaning": "冗余的",
+      "examReason": "语言精简类",
+      "mistake": "redundancy 名词"
+    },
+    {
+      "word": "ambiguous",
+      "pos": "adj.",
+      "meaning": "模棱两可的",
+      "examReason": "判断题陷阱",
+      "mistake": "ambiguity 名词"
+    },
+    {
+      "word": "feasible",
+      "pos": "adj.",
+      "meaning": "可行的",
+      "examReason": "方案评价类",
+      "mistake": "feasibility 名词"
+    },
+    {
+      "word": "viable",
+      "pos": "adj.",
+      "meaning": "可实施的",
+      "examReason": "商业方案类",
+      "mistake": "viability 名词"
+    },
+    {
+      "word": "tangible",
+      "pos": "adj.",
+      "meaning": "有形的；切实的",
+      "examReason": "成果描述类",
+      "mistake": "intangible 反义"
+    },
+    {
+      "word": "intangible",
+      "pos": "adj.",
+      "meaning": "无形的",
+      "examReason": "文化遗产类",
+      "mistake": "intangible heritage"
+    },
+    {
+      "word": "unprecedented",
+      "pos": "adj.",
+      "meaning": "前所未有的",
+      "examReason": "新闻学术类",
+      "mistake": "precedent 名词"
+    },
+    {
+      "word": "inevitable",
+      "pos": "adj.",
+      "meaning": "不可避免的",
+      "examReason": "趋势判断类",
+      "mistake": "inevitably 副词"
+    },
+    {
+      "word": "plausible",
+      "pos": "adj.",
+      "meaning": "貌似合理的",
+      "examReason": "推理判断题",
+      "mistake": "与 possible 程度不同"
+    },
+    {
+      "word": "comprehensive",
+      "pos": "adj.",
+      "meaning": "全面的",
+      "examReason": "研究描述类",
+      "mistake": "comprehensively 副词"
+    },
+    {
+      "word": "photosynthesis",
+      "pos": "n.",
+      "meaning": "光合作用",
+      "examReason": "生物",
+      "mistake": "photo+synthesis"
+    },
+    {
+      "word": "chromosome",
+      "pos": "n.",
+      "meaning": "染色体",
+      "examReason": "基因",
+      "mistake": "chrom-"
+    },
+    {
+      "word": "neuron",
+      "pos": "n.",
+      "meaning": "神经元",
+      "examReason": "心理生物",
+      "mistake": "neural"
+    },
+    {
+      "word": "longitudinal",
+      "pos": "adj.",
+      "meaning": "纵向的",
+      "examReason": "研究方法",
+      "mistake": "cross-sectional"
+    },
+    {
+      "word": "randomized",
+      "pos": "adj.",
+      "meaning": "随机化的",
+      "examReason": "医学试验",
+      "mistake": "randomize"
+    },
+    {
+      "word": "outlier",
+      "pos": "n.",
+      "meaning": "异常值",
+      "examReason": "数据",
+      "mistake": "chart题"
+    },
+    {
+      "word": "median",
+      "pos": "n.",
+      "meaning": "中位数",
+      "examReason": "图表",
+      "mistake": "mean/mode"
+    },
+    {
+      "word": "threshold",
+      "pos": "n.",
+      "meaning": "阈值",
+      "examReason": "科学",
+      "mistake": "critical"
+    },
+    {
+      "word": "catalyst",
+      "pos": "n.",
+      "meaning": "催化剂",
+      "examReason": "化学",
+      "mistake": "比喻用法"
+    },
+    {
+      "word": "carbon footprint",
+      "pos": "n.",
+      "meaning": "碳足迹",
+      "examReason": "环保",
+      "mistake": "footprint比喻"
+    },
+    {
+      "word": "carbon neutral",
+      "pos": "adj.",
+      "meaning": "碳中和",
+      "examReason": "政策",
+      "mistake": "neutrality"
+    },
+    {
+      "word": "fossil fuel",
+      "pos": "n.",
+      "meaning": "化石燃料",
+      "examReason": "环境",
+      "mistake": "不可数"
+    },
+    {
+      "word": "greenhouse gas",
+      "pos": "n.",
+      "meaning": "温室气体",
+      "examReason": "气候",
+      "mistake": "GHG"
+    },
+    {
+      "word": "glacier",
+      "pos": "n.",
+      "meaning": "冰川",
+      "examReason": "地理",
+      "mistake": "melting"
+    },
+    {
+      "word": "drought",
+      "pos": "n.",
+      "meaning": "干旱",
+      "examReason": "气候",
+      "mistake": "dry spell"
+    },
+    {
+      "word": "precipitation",
+      "pos": "n.",
+      "meaning": "降水量",
+      "examReason": "气象",
+      "mistake": "≠participation"
+    },
+    {
+      "word": "humidity",
+      "pos": "n.",
+      "meaning": "湿度",
+      "examReason": "气候",
+      "mistake": "humid"
+    },
+    {
+      "word": "symbiosis",
+      "pos": "n.",
+      "meaning": "共生",
+      "examReason": "生态",
+      "mistake": "symbiotic"
+    },
+    {
+      "word": "predator",
+      "pos": "n.",
+      "meaning": "捕食者",
+      "examReason": "生态链",
+      "mistake": "prey"
+    },
+    {
+      "word": "herbivore",
+      "pos": "n.",
+      "meaning": "食草动物",
+      "examReason": "生态",
+      "mistake": "carnivore"
+    },
+    {
+      "word": "invasive species",
+      "pos": "n.",
+      "meaning": "入侵物种",
+      "examReason": "环保",
+      "mistake": "invasive"
+    },
+    {
+      "word": "reforestation",
+      "pos": "n.",
+      "meaning": "重新造林",
+      "examReason": "环保",
+      "mistake": "re-+forest"
+    },
+    {
+      "word": "microclimate",
+      "pos": "n.",
+      "meaning": "小气候",
+      "examReason": "生态",
+      "mistake": "micro-"
+    },
+    {
+      "word": "aftershock",
+      "pos": "n.",
+      "meaning": "余震",
+      "examReason": "地震",
+      "mistake": "main shock"
+    }
+  ],
+  "writing": [
+    {
+      "word": "Furthermore",
+      "pos": "adv.",
+      "meaning": "此外；而且",
+      "examReason": "大作文递进论证首选",
+      "mistake": "句首大写；后接完整句"
+    },
+    {
+      "word": "Nevertheless",
+      "pos": "adv.",
+      "meaning": "尽管如此",
+      "examReason": "转折对比高分词",
+      "mistake": "比 but 更正式"
+    },
+    {
+      "word": "Consequently",
+      "pos": "adv.",
+      "meaning": "因此",
+      "examReason": "因果论证",
+      "mistake": "比 so 学术"
+    },
+    {
+      "word": "Moreover",
+      "pos": "adv.",
+      "meaning": "而且",
+      "examReason": "补充论点",
+      "mistake": "与 furthermore 近义"
+    },
+    {
+      "word": "Alternatively",
+      "pos": "adv.",
+      "meaning": "或者；另一方面",
+      "examReason": "提出替代方案",
+      "mistake": "alternative 形容词"
+    },
+    {
+      "word": "Notwithstanding",
+      "pos": "prep./adv.",
+      "meaning": "尽管",
+      "examReason": " formal 让步",
+      "mistake": "后接名词或从句"
+    },
+    {
+      "word": "Subsequently",
+      "pos": "adv.",
+      "meaning": "随后",
+      "examReason": "时间顺序论述",
+      "mistake": "subsequent 形容词"
+    },
+    {
+      "word": "Predominantly",
+      "pos": "adv.",
+      "meaning": "主要地",
+      "examReason": "数据描述",
+      "mistake": "predominant"
+    },
+    {
+      "word": "Comparatively",
+      "pos": "adv.",
+      "meaning": "相对地",
+      "examReason": "比较论述",
+      "mistake": "comparative"
+    },
+    {
+      "word": "Undoubtedly",
+      "pos": "adv.",
+      "meaning": "毫无疑问",
+      "examReason": "强调观点",
+      "mistake": "doubt 词族"
+    },
+    {
+      "word": "significant",
+      "pos": "adj.",
+      "meaning": "显著的",
+      "examReason": "Task 1 趋势描述",
+      "mistake": "significantly 副词"
+    },
+    {
+      "word": "substantial",
+      "pos": "adj.",
+      "meaning": "大量的",
+      "examReason": "程度修饰",
+      "mistake": "substantially"
+    },
+    {
+      "word": "considerable",
+      "pos": "adj.",
+      "meaning": "相当大的",
+      "examReason": "变化描述",
+      "mistake": "considerably"
+    },
+    {
+      "word": "marginal",
+      "pos": "adj.",
+      "meaning": "微小的",
+      "examReason": "小幅变化",
+      "mistake": "marginally"
+    },
+    {
+      "word": "prevalent",
+      "pos": "adj.",
+      "meaning": "流行的；普遍的",
+      "examReason": "现象描述",
+      "mistake": "prevalence 名词"
+    },
+    {
+      "word": "detrimental",
+      "pos": "adj.",
+      "meaning": "有害的",
+      "examReason": "负面影响论述",
+      "mistake": "be detrimental to"
+    },
+    {
+      "word": "beneficial",
+      "pos": "adj.",
+      "meaning": "有益的",
+      "examReason": "正面影响",
+      "mistake": "be beneficial to"
+    },
+    {
+      "word": "inevitable",
+      "pos": "adj.",
+      "meaning": "不可避免的",
+      "examReason": "趋势判断",
+      "mistake": "inevitably"
+    },
+    {
+      "word": "plausible",
+      "pos": "adj.",
+      "meaning": "合理的",
+      "examReason": "解释论证",
+      "mistake": "plausibility"
+    },
+    {
+      "word": "comprehensive",
+      "pos": "adj.",
+      "meaning": "全面的",
+      "examReason": "措施描述",
+      "mistake": "comprehensively"
+    },
+    {
+      "word": "facilitate",
+      "pos": "v.",
+      "meaning": "促进；使便利",
+      "examReason": "解决方案类",
+      "mistake": "facilitation 名词"
+    },
+    {
+      "word": "alleviate",
+      "pos": "v.",
+      "meaning": "缓解",
+      "examReason": "问题对策",
+      "mistake": "alleviation"
+    },
+    {
+      "word": "exacerbate",
+      "pos": "v.",
+      "meaning": "加剧",
+      "examReason": "问题恶化",
+      "mistake": "exacerbation"
+    },
+    {
+      "word": "mitigate",
+      "pos": "v.",
+      "meaning": "减轻",
+      "examReason": "环境/社会对策",
+      "mistake": "mitigation"
+    },
+    {
+      "word": "prioritize",
+      "pos": "v.",
+      "meaning": "优先考虑",
+      "examReason": "建议类作文",
+      "mistake": "priority 名词"
+    },
+    {
+      "word": "implement",
+      "pos": "v.",
+      "meaning": "实施",
+      "examReason": "政策建议",
+      "mistake": "implementation"
+    },
+    {
+      "word": "advocate",
+      "pos": "v.",
+      "meaning": "提倡",
+      "examReason": "观点表达",
+      "mistake": "advocacy 名词"
+    },
+    {
+      "word": "demonstrate",
+      "pos": "v.",
+      "meaning": "证明；展示",
+      "examReason": "举例论证",
+      "mistake": "demonstration"
+    },
+    {
+      "word": "illustrate",
+      "pos": "v.",
+      "meaning": "说明",
+      "examReason": "举例连接",
+      "mistake": "illustration"
+    },
+    {
+      "word": "emphasize",
+      "pos": "v.",
+      "meaning": "强调",
+      "examReason": "观点突出",
+      "mistake": "emphasis / emphasise"
+    },
+    {
+      "word": "proportion",
+      "pos": "n.",
+      "meaning": "比例",
+      "examReason": "Task 1 必用",
+      "mistake": "proportion of"
+    },
+    {
+      "word": "trend",
+      "pos": "n.",
+      "meaning": "趋势",
+      "examReason": "图表概述",
+      "mistake": "trend towards"
+    },
+    {
+      "word": "fluctuation",
+      "pos": "n.",
+      "meaning": "波动",
+      "examReason": "折线图描述",
+      "mistake": "fluctuate 动词"
+    },
+    {
+      "word": "peak",
+      "pos": "n./v.",
+      "meaning": "峰值；达到顶峰",
+      "examReason": "最高点描述",
+      "mistake": "peak at"
+    },
+    {
+      "word": "decline",
+      "pos": "n./v.",
+      "meaning": "下降",
+      "examReason": "趋势描述",
+      "mistake": "on the decline"
+    },
+    {
+      "word": "surge",
+      "pos": "n./v.",
+      "meaning": "激增",
+      "examReason": "大幅上升",
+      "mistake": "surge in"
+    },
+    {
+      "word": "plateau",
+      "pos": "n.",
+      "meaning": "稳定期",
+      "examReason": "持平描述",
+      "mistake": "remain plateaued"
+    },
+    {
+      "word": "distribution",
+      "pos": "n.",
+      "meaning": "分布",
+      "examReason": "饼图/map",
+      "mistake": "distribute 动词"
+    },
+    {
+      "word": "percentage",
+      "pos": "n.",
+      "meaning": "百分比",
+      "examReason": "数据表达",
+      "mistake": "percent / percentage"
+    },
+    {
+      "word": "ratio",
+      "pos": "n.",
+      "meaning": "比率",
+      "examReason": "比较数据",
+      "mistake": "ratio of A to B"
+    },
+    {
+      "word": "urbanization",
+      "pos": "n.",
+      "meaning": "城市化",
+      "examReason": "社会类大作文",
+      "mistake": "urbanized"
+    },
+    {
+      "word": "globalization",
+      "pos": "n.",
+      "meaning": "全球化",
+      "examReason": "经济类话题",
+      "mistake": "globalize"
+    },
+    {
+      "word": "industrialization",
+      "pos": "n.",
+      "meaning": "工业化",
+      "examReason": "发展类论述",
+      "mistake": "industrialized"
+    },
+    {
+      "word": "migration",
+      "pos": "n.",
+      "meaning": "迁移",
+      "examReason": "人口类作文",
+      "mistake": "migrant"
+    },
+    {
+      "word": "overpopulation",
+      "pos": "n.",
+      "meaning": "人口过剩",
+      "examReason": "环境社会类",
+      "mistake": "overpopulated"
+    },
+    {
+      "word": "unemployment",
+      "pos": "n.",
+      "meaning": "失业",
+      "examReason": "经济类必考",
+      "mistake": "unemployed"
+    },
+    {
+      "word": "inequality",
+      "pos": "n.",
+      "meaning": "不平等",
+      "examReason": "社会类核心",
+      "mistake": "income inequality"
+    },
+    {
+      "word": "infrastructure",
+      "pos": "n.",
+      "meaning": "基础设施",
+      "examReason": "政府投资类",
+      "mistake": "不可数"
+    },
+    {
+      "word": "investment",
+      "pos": "n.",
+      "meaning": "投资",
+      "examReason": "经济政策类",
+      "mistake": "invest in"
+    },
+    {
+      "word": "expenditure",
+      "pos": "n.",
+      "meaning": "支出",
+      "examReason": "政府预算类",
+      "mistake": "government expenditure"
+    },
+    {
+      "word": "revenue",
+      "pos": "n.",
+      "meaning": "收入",
+      "examReason": "经济图表",
+      "mistake": "tax revenue"
+    },
+    {
+      "word": "budget",
+      "pos": "n.",
+      "meaning": "预算",
+      "examReason": "财政类",
+      "mistake": "budget allocation"
+    },
+    {
+      "word": "allocate",
+      "pos": "v.",
+      "meaning": "分配",
+      "examReason": "资源分配论述",
+      "mistake": "allocation"
+    },
+    {
+      "word": "resource",
+      "pos": "n.",
+      "meaning": "资源",
+      "examReason": "环境经济类",
+      "mistake": "natural resources"
+    },
+    {
+      "word": "constraint",
+      "pos": "n.",
+      "meaning": "限制",
+      "examReason": "问题分析",
+      "mistake": "constrain 动词"
+    },
+    {
+      "word": "implication",
+      "pos": "n.",
+      "meaning": "影响；含义",
+      "examReason": "结果论述",
+      "mistake": "imply 动词"
+    },
+    {
+      "word": "ramification",
+      "pos": "n.",
+      "meaning": "后果",
+      "examReason": "深度分析",
+      "mistake": "复数 ramifications 常见"
+    },
+    {
+      "word": "drawback",
+      "pos": "n.",
+      "meaning": "缺点",
+      "examReason": "利弊论述",
+      "mistake": "与 disadvantage 近义"
+    },
+    {
+      "word": "merit",
+      "pos": "n.",
+      "meaning": "优点",
+      "examReason": "利弊论述",
+      "mistake": "与 demerit 对比"
+    },
+    {
+      "word": "viability",
+      "pos": "n.",
+      "meaning": "可行性",
+      "examReason": "方案评价",
+      "mistake": "viable 形容词"
+    },
+    {
+      "word": "accountability",
+      "pos": "n.",
+      "meaning": "问责",
+      "examReason": "政府类",
+      "mistake": "accountable"
+    },
+    {
+      "word": "legislation",
+      "pos": "n.",
+      "meaning": "立法",
+      "examReason": "法律措施",
+      "mistake": "legislative"
+    },
+    {
+      "word": "regulation",
+      "pos": "n.",
+      "meaning": "监管",
+      "examReason": "政策类",
+      "mistake": "regulatory"
+    },
+    {
+      "word": "enforce",
+      "pos": "v.",
+      "meaning": "执行（法律）",
+      "examReason": "政策实施",
+      "mistake": "enforcement"
+    },
+    {
+      "word": "comply",
+      "pos": "v.",
+      "meaning": "遵守",
+      "examReason": "规则论述",
+      "mistake": "compliance"
+    },
+    {
+      "word": "penalty",
+      "pos": "n.",
+      "meaning": "处罚",
+      "examReason": "法律后果",
+      "mistake": "penalize 动词"
+    },
+    {
+      "word": "incentive",
+      "pos": "n.",
+      "meaning": "激励",
+      "examReason": "政策工具",
+      "mistake": "incentivize"
+    },
+    {
+      "word": "subsidy",
+      "pos": "n.",
+      "meaning": "补贴",
+      "examReason": "经济政策",
+      "mistake": "subsidize"
+    },
+    {
+      "word": "taxation",
+      "pos": "n.",
+      "meaning": "税收",
+      "examReason": "财政政策",
+      "mistake": "tax 动词"
+    },
+    {
+      "word": "welfare",
+      "pos": "n.",
+      "meaning": "福利",
+      "examReason": "社会政策",
+      "mistake": "welfare system"
+    },
+    {
+      "word": "disparity",
+      "pos": "n.",
+      "meaning": "差距",
+      "examReason": "社会不平等",
+      "mistake": "disparities 复数"
+    },
+    {
+      "word": "exploitation",
+      "pos": "n.",
+      "meaning": "剥削；开发",
+      "examReason": "一词多义",
+      "mistake": "exploit 动词"
+    },
+    {
+      "word": "sustainability",
+      "pos": "n.",
+      "meaning": "可持续性",
+      "examReason": "环境类核心",
+      "mistake": "sustainable"
+    },
+    {
+      "word": "renewable",
+      "pos": "adj.",
+      "meaning": "可再生的",
+      "examReason": "能源类",
+      "mistake": "renewable energy"
+    },
+    {
+      "word": "emission",
+      "pos": "n.",
+      "meaning": "排放",
+      "examReason": "环境类",
+      "mistake": "carbon emissions"
+    },
+    {
+      "word": "conservation",
+      "pos": "n.",
+      "meaning": "保护",
+      "examReason": "环保措施",
+      "mistake": "wildlife conservation"
+    },
+    {
+      "word": "degradation",
+      "pos": "n.",
+      "meaning": "退化",
+      "examReason": "环境问题",
+      "mistake": "environmental degradation"
+    },
+    {
+      "word": "contamination",
+      "pos": "n.",
+      "meaning": "污染",
+      "examReason": "环境危害",
+      "mistake": "contaminate"
+    },
+    {
+      "word": "biodiversity",
+      "pos": "n.",
+      "meaning": "生物多样性",
+      "examReason": "环保论述",
+      "mistake": "loss of biodiversity"
+    },
+    {
+      "word": "ecosystem",
+      "pos": "n.",
+      "meaning": "生态系统",
+      "examReason": "环境平衡",
+      "mistake": "ecological"
+    },
+    {
+      "word": "deforestation",
+      "pos": "n.",
+      "meaning": "砍林",
+      "examReason": "因果链论述",
+      "mistake": "cause of deforestation"
+    },
+    {
+      "word": "habitat",
+      "pos": "n.",
+      "meaning": "栖息地",
+      "examReason": "动物保护",
+      "mistake": "habitat destruction"
+    },
+    {
+      "word": "extinction",
+      "pos": "n.",
+      "meaning": "灭绝",
+      "examReason": "环保结果",
+      "mistake": "face extinction"
+    },
+    {
+      "word": "phenomenon",
+      "pos": "n.",
+      "meaning": "现象",
+      "examReason": "引出话题",
+      "mistake": "复数 phenomena"
+    },
+    {
+      "word": "tendency",
+      "pos": "n.",
+      "meaning": "趋势",
+      "examReason": "社会现象",
+      "mistake": "tend to 动词"
+    },
+    {
+      "word": "On the one hand",
+      "pos": "phr.",
+      "meaning": "一方面",
+      "examReason": "利弊结构",
+      "mistake": "需配 on the other hand"
+    },
+    {
+      "word": "On the other hand",
+      "pos": "phr.",
+      "meaning": "另一方面",
+      "examReason": "利弊结构",
+      "mistake": "成对使用"
+    },
+    {
+      "word": "In contrast",
+      "pos": "phr.",
+      "meaning": "相比之下",
+      "examReason": "对比论证",
+      "mistake": "后接对比点"
+    },
+    {
+      "word": "By contrast",
+      "pos": "phr.",
+      "meaning": "相反地",
+      "examReason": "强对比",
+      "mistake": "与 in contrast 近义"
+    },
+    {
+      "word": "In addition",
+      "pos": "phr.",
+      "meaning": "此外",
+      "examReason": "递进",
+      "mistake": "较口语，大作文可用"
+    },
+    {
+      "word": "As a result",
+      "pos": "phr.",
+      "meaning": "因此",
+      "examReason": "结果连接",
+      "mistake": "因果逻辑"
+    },
+    {
+      "word": "For instance",
+      "pos": "phr.",
+      "meaning": "例如",
+      "examReason": "举例",
+      "mistake": "比 for example 稍正式"
+    },
+    {
+      "word": "In particular",
+      "pos": "phr.",
+      "meaning": "尤其",
+      "examReason": "强调细节",
+      "mistake": "particularly 副词"
+    },
+    {
+      "word": "To summarize",
+      "pos": "phr.",
+      "meaning": "总之",
+      "examReason": "结尾段",
+      "mistake": "in summary 近义"
+    },
+    {
+      "word": "In conclusion",
+      "pos": "phr.",
+      "meaning": "总之",
+      "examReason": "结尾段必背",
+      "mistake": "不要引入新观点"
+    },
+    {
+      "word": "It is evident that",
+      "pos": "phr.",
+      "meaning": "显然…",
+      "examReason": "引出结论",
+      "mistake": "evident 形容词"
+    },
+    {
+      "word": "There is no doubt that",
+      "pos": "phr.",
+      "meaning": "毫无疑问…",
+      "examReason": "强调观点",
+      "mistake": "略模板化慎用"
+    },
+    {
+      "word": "play a vital role",
+      "pos": "phr.",
+      "meaning": "起关键作用",
+      "examReason": "重要性论述",
+      "mistake": "vital / crucial / essential"
+    },
+    {
+      "word": "a wide range of",
+      "pos": "phr.",
+      "meaning": "各种各样的",
+      "examReason": "范围表达",
+      "mistake": "range of"
+    },
+    {
+      "word": "a growing number of",
+      "pos": "phr.",
+      "meaning": "越来越多的",
+      "examReason": "趋势表达",
+      "mistake": "increasing number"
+    },
+    {
+      "word": "be attributed to",
+      "pos": "phr.",
+      "meaning": "归因于",
+      "examReason": "原因分析",
+      "mistake": "attribute A to B"
+    },
+    {
+      "word": "lead to",
+      "pos": "phr.",
+      "meaning": "导致",
+      "examReason": "因果",
+      "mistake": "result in 近义"
+    },
+    {
+      "word": "result in",
+      "pos": "phr.",
+      "meaning": "导致（结果）",
+      "examReason": "因果",
+      "mistake": "lead to / cause"
+    },
+    {
+      "word": "stem from",
+      "pos": "phr.",
+      "meaning": "源于",
+      "examReason": "原因",
+      "mistake": "originate from"
+    },
+    {
+      "word": "give rise to",
+      "pos": "phr.",
+      "meaning": "引起",
+      "examReason": "正式因果",
+      "mistake": "较书面"
+    },
+    {
+      "word": "pose a threat to",
+      "pos": "phr.",
+      "meaning": "对…构成威胁",
+      "examReason": "问题论述",
+      "mistake": "threat 名词"
+    },
+    {
+      "word": "have an impact on",
+      "pos": "phr.",
+      "meaning": "对…有影响",
+      "examReason": "影响论述",
+      "mistake": "impact on/upon"
+    },
+    {
+      "word": "be concerned about",
+      "pos": "phr.",
+      "meaning": "担心",
+      "examReason": "态度表达",
+      "mistake": "concern 名词"
+    },
+    {
+      "word": "be committed to",
+      "pos": "phr.",
+      "meaning": "致力于",
+      "examReason": "态度/政策",
+      "mistake": "commitment"
+    },
+    {
+      "word": "be exposed to",
+      "pos": "phr.",
+      "meaning": "暴露于；接触",
+      "examReason": "风险/经历",
+      "mistake": "exposure 名词"
+    },
+    {
+      "word": "be prone to",
+      "pos": "phr.",
+      "meaning": "易于",
+      "examReason": "倾向描述",
+      "mistake": "prone 形容词"
+    },
+    {
+      "word": "be liable to",
+      "pos": "phr.",
+      "meaning": "易于；可能",
+      "examReason": "风险描述",
+      "mistake": "liability 名词"
+    },
+    {
+      "word": "with regard to",
+      "pos": "phr.",
+      "meaning": "关于",
+      "examReason": "话题引入",
+      "mistake": "regarding / concerning"
+    },
+    {
+      "word": "in terms of",
+      "pos": "phr.",
+      "meaning": "在…方面",
+      "examReason": "角度分析",
+      "mistake": "from the perspective of"
+    },
+    {
+      "word": "in the long run",
+      "pos": "phr.",
+      "meaning": "从长远看",
+      "examReason": "结论段",
+      "mistake": "long-term"
+    },
+    {
+      "word": "in the short term",
+      "pos": "phr.",
+      "meaning": "短期来看",
+      "examReason": "时间对比",
+      "mistake": "short-term"
+    },
+    {
+      "word": "In light of",
+      "pos": "phr.",
+      "meaning": "鉴于",
+      "examReason": "正式原因",
+      "mistake": "书面"
+    },
+    {
+      "word": "With respect to",
+      "pos": "phr.",
+      "meaning": "关于",
+      "examReason": "学术",
+      "mistake": "regarding"
+    },
+    {
+      "word": "A plethora of",
+      "pos": "phr.",
+      "meaning": "大量的",
+      "examReason": "书面",
+      "mistake": "勿滥用"
+    },
+    {
+      "word": "By and large",
+      "pos": "phr.",
+      "meaning": "总的来说",
+      "examReason": "结论",
+      "mistake": "口语化"
+    },
+    {
+      "word": "To a certain extent",
+      "pos": "phr.",
+      "meaning": "在一定程度上",
+      "examReason": "让步",
+      "mistake": "partially"
+    },
+    {
+      "word": "This suggests that",
+      "pos": "phr.",
+      "meaning": "这表明",
+      "examReason": "分析",
+      "mistake": "indicate"
+    },
+    {
+      "word": "A growing body of evidence",
+      "pos": "phr.",
+      "meaning": "越来越多证据",
+      "examReason": "论证",
+      "mistake": "evidence不可数"
+    },
+    {
+      "word": "address the issue",
+      "pos": "phr.",
+      "meaning": "解决问题",
+      "examReason": "对策",
+      "mistake": "deal with"
+    },
+    {
+      "word": "take measures",
+      "pos": "phr.",
+      "meaning": "采取措施",
+      "examReason": "政策",
+      "mistake": "measure可数"
+    },
+    {
+      "word": "play a pivotal role",
+      "pos": "phr.",
+      "meaning": "起关键作用",
+      "examReason": "重要性",
+      "mistake": "pivotal"
+    },
+    {
+      "word": "a double-edged sword",
+      "pos": "phr.",
+      "meaning": "双刃剑",
+      "examReason": "利弊",
+      "mistake": "习语"
+    },
+    {
+      "word": "the pros and cons",
+      "pos": "phr.",
+      "meaning": "利弊",
+      "examReason": "discuss views",
+      "mistake": "advantages"
+    },
+    {
+      "word": "short-sighted",
+      "pos": "adj.",
+      "meaning": "短视的",
+      "examReason": "批评",
+      "mistake": "myopic"
+    },
+    {
+      "word": "far-reaching",
+      "pos": "adj.",
+      "meaning": "深远的",
+      "examReason": "影响",
+      "mistake": "long-term"
+    },
+    {
+      "word": "multifaceted",
+      "pos": "adj.",
+      "meaning": "多面的",
+      "examReason": "复杂",
+      "mistake": "facet"
+    },
+    {
+      "word": "paramount",
+      "pos": "adj.",
+      "meaning": "至关重要的",
+      "examReason": "强调",
+      "mistake": "crucial"
+    },
+    {
+      "word": "indispensable",
+      "pos": "adj.",
+      "meaning": "不可或缺的",
+      "examReason": "重要性",
+      "mistake": "dispensable反义"
+    },
+    {
+      "word": "conducive",
+      "pos": "adj.",
+      "meaning": "有助于的",
+      "examReason": "正面",
+      "mistake": "conducive to"
+    },
+    {
+      "word": "counterproductive",
+      "pos": "adj.",
+      "meaning": "适得其反",
+      "examReason": "批评",
+      "mistake": "counter-"
+    },
+    {
+      "word": "undermine",
+      "pos": "v.",
+      "meaning": "削弱",
+      "examReason": "负面",
+      "mistake": "undermine"
+    },
+    {
+      "word": "bolster",
+      "pos": "v.",
+      "meaning": "加强",
+      "examReason": "正面",
+      "mistake": "boost"
+    },
+    {
+      "word": "curb",
+      "pos": "v.",
+      "meaning": "抑制",
+      "examReason": "控制",
+      "mistake": "curb pollution"
+    },
+    {
+      "word": "harness",
+      "pos": "v.",
+      "meaning": "利用",
+      "examReason": "科技环保",
+      "mistake": "harness energy"
+    },
+    {
+      "word": "foster",
+      "pos": "v.",
+      "meaning": "培养促进",
+      "examReason": "社会",
+      "mistake": "foster creativity"
+    },
+    {
+      "word": "eradicate",
+      "pos": "v.",
+      "meaning": "根除",
+      "examReason": "解决问题",
+      "mistake": "eradicate poverty"
+    }
+  ],
+  "speaking": [
+    {
+      "word": "absolutely",
+      "pos": "adv.",
+      "meaning": "绝对地；当然",
+      "examReason": "Part 1 肯定回答",
+      "mistake": "不要每句都用，避免机械"
+    },
+    {
+      "word": "definitely",
+      "pos": "adv.",
+      "meaning": "肯定地",
+      "examReason": "表达确定",
+      "mistake": "与 absolutely 轮换"
+    },
+    {
+      "word": "probably",
+      "pos": "adv.",
+      "meaning": "可能",
+      "examReason": "模糊回答",
+      "mistake": "probable 形容词"
+    },
+    {
+      "word": "occasionally",
+      "pos": "adv.",
+      "meaning": "偶尔",
+      "examReason": "频率副词",
+      "mistake": "比 sometimes 正式"
+    },
+    {
+      "word": "frequently",
+      "pos": "adv.",
+      "meaning": "频繁地",
+      "examReason": "频率描述",
+      "mistake": "frequency 名词"
+    },
+    {
+      "word": "rarely",
+      "pos": "adv.",
+      "meaning": "很少",
+      "examReason": "频率",
+      "mistake": "hardly ever 近义"
+    },
+    {
+      "word": "gradually",
+      "pos": "adv.",
+      "meaning": "逐渐地",
+      "examReason": "变化描述",
+      "mistake": "gradual 形容词"
+    },
+    {
+      "word": "instantly",
+      "pos": "adv.",
+      "meaning": "立刻",
+      "examReason": "时间副词",
+      "mistake": "instant 形容词"
+    },
+    {
+      "word": "roughly",
+      "pos": "adv.",
+      "meaning": "大约",
+      "examReason": "约数表达",
+      "mistake": "approximately 近义"
+    },
+    {
+      "word": "approximately",
+      "pos": "adv.",
+      "meaning": "大约",
+      "examReason": "数据约数",
+      "mistake": "about 更口语"
+    },
+    {
+      "word": "passionate",
+      "pos": "adj.",
+      "meaning": "热情的",
+      "examReason": "人物/兴趣描述",
+      "mistake": "be passionate about"
+    },
+    {
+      "word": "enthusiastic",
+      "pos": "adj.",
+      "meaning": "热情的",
+      "examReason": "态度描述",
+      "mistake": "enthusiasm 名词"
+    },
+    {
+      "word": "motivated",
+      "pos": "adj.",
+      "meaning": "有动力的",
+      "examReason": "工作学习",
+      "mistake": "motivation"
+    },
+    {
+      "word": "ambitious",
+      "pos": "adj.",
+      "meaning": "有抱负的",
+      "examReason": "Part 1 工作/目标",
+      "mistake": "ambition 名词"
+    },
+    {
+      "word": "outgoing",
+      "pos": "adj.",
+      "meaning": "外向的",
+      "examReason": "性格题",
+      "mistake": "与 introverted 反义"
+    },
+    {
+      "word": "reserved",
+      "pos": "adj.",
+      "meaning": "内敛的",
+      "examReason": "性格题",
+      "mistake": "不要理解成「预订的」"
+    },
+    {
+      "word": "reliable",
+      "pos": "adj.",
+      "meaning": "可靠的",
+      "examReason": "人物品质",
+      "mistake": "rely on"
+    },
+    {
+      "word": "creative",
+      "pos": "adj.",
+      "meaning": "有创造力的",
+      "examReason": "工作/爱好",
+      "mistake": "creativity"
+    },
+    {
+      "word": "adaptable",
+      "pos": "adj.",
+      "meaning": "适应性强的",
+      "examReason": "工作场景",
+      "mistake": "adapt to"
+    },
+    {
+      "word": "conscientious",
+      "pos": "adj.",
+      "meaning": "认真的",
+      "examReason": "工作品质",
+      "mistake": "conscience 不同义"
+    },
+    {
+      "word": "hang out",
+      "pos": "phr. v.",
+      "meaning": "闲逛；消磨时间",
+      "examReason": "Part 1 社交",
+      "mistake": "非正式，口语自然"
+    },
+    {
+      "word": "catch up",
+      "pos": "phr. v.",
+      "meaning": "叙旧；赶上",
+      "examReason": "朋友话题",
+      "mistake": "catch up with"
+    },
+    {
+      "word": "wind down",
+      "pos": "phr. v.",
+      "meaning": "放松",
+      "examReason": "日常 routine",
+      "mistake": "反义 wind up"
+    },
+    {
+      "word": "pick up",
+      "pos": "phr. v.",
+      "meaning": "学会；接人",
+      "examReason": "多义短语",
+      "mistake": "pick up a skill"
+    },
+    {
+      "word": "run into",
+      "pos": "phr. v.",
+      "meaning": "偶遇",
+      "examReason": "经历叙述",
+      "mistake": "bump into 近义"
+    },
+    {
+      "word": "look forward to",
+      "pos": "phr.",
+      "meaning": "期待",
+      "examReason": "计划话题",
+      "mistake": "后接名词/-ing"
+    },
+    {
+      "word": "get along with",
+      "pos": "phr.",
+      "meaning": "与…相处",
+      "examReason": "人际关系",
+      "mistake": "get on with 英式"
+    },
+    {
+      "word": "take up",
+      "pos": "phr. v.",
+      "meaning": "开始从事",
+      "examReason": "爱好话题",
+      "mistake": "take up a hobby"
+    },
+    {
+      "word": "give up",
+      "pos": "phr. v.",
+      "meaning": "放弃",
+      "examReason": "习惯改变",
+      "mistake": "give up doing"
+    },
+    {
+      "word": "keep in touch",
+      "pos": "phr.",
+      "meaning": "保持联系",
+      "examReason": "朋友话题",
+      "mistake": "lose touch 反义"
+    },
+    {
+      "word": "scenic",
+      "pos": "adj.",
+      "meaning": "风景优美的",
+      "examReason": "旅游 Part 1/2",
+      "mistake": "scenery 名词"
+    },
+    {
+      "word": "cozy",
+      "pos": "adj.",
+      "meaning": "舒适的（美式 cozy）",
+      "examReason": "描述房间/咖啡馆",
+      "mistake": "英式 cosy"
+    },
+    {
+      "word": "spacious",
+      "pos": "adj.",
+      "meaning": "宽敞的",
+      "examReason": "住所描述",
+      "mistake": "space 名词"
+    },
+    {
+      "word": "crowded",
+      "pos": "adj.",
+      "meaning": "拥挤的",
+      "examReason": "城市/交通",
+      "mistake": "crowd 名词"
+    },
+    {
+      "word": "convenient",
+      "pos": "adj.",
+      "meaning": "便利的",
+      "examReason": "地点描述",
+      "mistake": "convenience 名词"
+    },
+    {
+      "word": "affordable",
+      "pos": "adj.",
+      "meaning": "负担得起的",
+      "examReason": "购物价格",
+      "mistake": "afford 动词"
+    },
+    {
+      "word": "luxurious",
+      "pos": "adj.",
+      "meaning": "奢侈的",
+      "examReason": "酒店旅行",
+      "mistake": "luxury 名词"
+    },
+    {
+      "word": "remote",
+      "pos": "adj.",
+      "meaning": "偏远的",
+      "examReason": "地点 Part 2",
+      "mistake": "remote area"
+    },
+    {
+      "word": "vibrant",
+      "pos": "adj.",
+      "meaning": "充满活力的",
+      "examReason": "城市描述",
+      "mistake": "vibrant city"
+    },
+    {
+      "word": "picturesque",
+      "pos": "adj.",
+      "meaning": "如画的",
+      "examReason": "旅行描述高分词",
+      "mistake": "发音 /ˌpɪktʃəˈresk/"
+    },
+    {
+      "word": "recommend",
+      "pos": "v.",
+      "meaning": "推荐",
+      "examReason": "Part 1 常问",
+      "mistake": "recommend doing"
+    },
+    {
+      "word": "prefer",
+      "pos": "v.",
+      "meaning": "更喜欢",
+      "examReason": "比较偏好",
+      "mistake": "prefer A to B"
+    },
+    {
+      "word": "tend to",
+      "pos": "phr.",
+      "meaning": "倾向于",
+      "examReason": "习惯描述",
+      "mistake": "tendency 名词"
+    },
+    {
+      "word": "used to",
+      "pos": "phr.",
+      "meaning": "过去常常",
+      "examReason": "童年话题",
+      "mistake": "be used to 不同义"
+    },
+    {
+      "word": "be keen on",
+      "pos": "phr.",
+      "meaning": "热衷于",
+      "examReason": "英式口语",
+      "mistake": "keen 形容词"
+    },
+    {
+      "word": "be fond of",
+      "pos": "phr.",
+      "meaning": "喜欢",
+      "examReason": "爱好表达",
+      "mistake": "fondness 名词"
+    },
+    {
+      "word": "be crazy about",
+      "pos": "phr.",
+      "meaning": "痴迷",
+      "examReason": "强调程度",
+      "mistake": "较非正式"
+    },
+    {
+      "word": "can't stand",
+      "pos": "phr.",
+      "meaning": "无法忍受",
+      "examReason": " dislike 表达",
+      "mistake": "后接名词/-ing"
+    },
+    {
+      "word": "feel like",
+      "pos": "phr.",
+      "meaning": "想要；感觉像",
+      "examReason": "日常口语",
+      "mistake": "feel like doing"
+    },
+    {
+      "word": "would rather",
+      "pos": "phr.",
+      "meaning": "宁愿",
+      "examReason": "偏好对比",
+      "mistake": "would rather do A than B"
+    },
+    {
+      "word": "it depends",
+      "pos": "phr.",
+      "meaning": "看情况",
+      "examReason": "Part 1 万能句",
+      "mistake": "展开说明 depend on what"
+    },
+    {
+      "word": "to be honest",
+      "pos": "phr.",
+      "meaning": "说实话",
+      "examReason": "引入真实观点",
+      "mistake": " frankly 近义"
+    },
+    {
+      "word": "as far as I know",
+      "pos": "phr.",
+      "meaning": "据我所知",
+      "examReason": "不确定信息",
+      "mistake": "as far as I’m concerned 不同"
+    },
+    {
+      "word": "off the top of my head",
+      "pos": "phr.",
+      "meaning": "一时想不起来/随口",
+      "examReason": "争取思考时间",
+      "mistake": "地道口语"
+    },
+    {
+      "word": "come to mind",
+      "pos": "phr.",
+      "meaning": "想到",
+      "examReason": "举例前缓冲",
+      "mistake": "something comes to mind"
+    },
+    {
+      "word": "a stone's throw",
+      "pos": "phr.",
+      "meaning": "很近",
+      "examReason": "距离描述",
+      "mistake": "习语"
+    },
+    {
+      "word": "once in a blue moon",
+      "pos": "phr.",
+      "meaning": "极少",
+      "examReason": "频率习语",
+      "mistake": "比 rarely 生动"
+    },
+    {
+      "word": "break the ice",
+      "pos": "phr.",
+      "meaning": "打破僵局",
+      "examReason": "社交场景",
+      "mistake": "icebreaker"
+    },
+    {
+      "word": "hit it off",
+      "pos": "phr.",
+      "meaning": "一拍即合",
+      "examReason": "交友 Part 2",
+      "mistake": "with someone"
+    },
+    {
+      "word": "go the extra mile",
+      "pos": "phr.",
+      "meaning": "格外努力",
+      "examReason": "工作/人物描述",
+      "mistake": "extra mile"
+    },
+    {
+      "word": "learn the ropes",
+      "pos": "phr.",
+      "meaning": "熟悉门道",
+      "examReason": "新工作",
+      "mistake": " ropes"
+    },
+    {
+      "word": "call it a day",
+      "pos": "phr.",
+      "meaning": "收工",
+      "examReason": "日常 routine",
+      "mistake": "结束活动"
+    },
+    {
+      "word": "sleep in",
+      "pos": "phr. v.",
+      "meaning": "睡懒觉",
+      "examReason": "Part 1 日常",
+      "mistake": "sleep late 近义"
+    },
+    {
+      "word": "stay up late",
+      "pos": "phr.",
+      "meaning": "熬夜",
+      "examReason": "Part 1 保留题",
+      "mistake": "pull an all-nighter 更夸张"
+    },
+    {
+      "word": "grab a bite",
+      "pos": "phr.",
+      "meaning": "随便吃点",
+      "examReason": "饮食话题",
+      "mistake": "非正式"
+    },
+    {
+      "word": "home-cooked meal",
+      "pos": "n. phr.",
+      "meaning": "家常菜",
+      "examReason": "Food 话题",
+      "mistake": "vs takeaway"
+    },
+    {
+      "word": "fast food",
+      "pos": "n.",
+      "meaning": "快餐",
+      "examReason": "饮食偏好",
+      "mistake": "junk food 更贬义"
+    },
+    {
+      "word": "balanced diet",
+      "pos": "n. phr.",
+      "meaning": "均衡饮食",
+      "examReason": "健康话题",
+      "mistake": "balance 动词"
+    },
+    {
+      "word": "work-life balance",
+      "pos": "n. phr.",
+      "meaning": "工作生活平衡",
+      "examReason": "工作 Part 1",
+      "mistake": "high-frequency"
+    },
+    {
+      "word": "deadline pressure",
+      "pos": "n. phr.",
+      "meaning": "截止压力",
+      "examReason": "工作/study",
+      "mistake": "pressure 不可数"
+    },
+    {
+      "word": "team player",
+      "pos": "n. phr.",
+      "meaning": "团队合作者",
+      "examReason": "工作品质",
+      "mistake": "teamwork"
+    },
+    {
+      "word": "public speaking",
+      "pos": "n.",
+      "meaning": "公开演讲",
+      "examReason": "技能话题",
+      "mistake": "speaking 动名词"
+    },
+    {
+      "word": "body language",
+      "pos": "n.",
+      "meaning": "肢体语言",
+      "examReason": "交流话题",
+      "mistake": "不可数"
+    },
+    {
+      "word": "eye contact",
+      "pos": "n.",
+      "meaning": "眼神交流",
+      "examReason": "沟通技巧",
+      "mistake": "maintain eye contact"
+    },
+    {
+      "word": "small talk",
+      "pos": "n.",
+      "meaning": "闲聊",
+      "examReason": "社交场景",
+      "mistake": "make small talk"
+    },
+    {
+      "word": "native speaker",
+      "pos": "n.",
+      "meaning": "母语者",
+      "examReason": "语言学习",
+      "mistake": "non-native 反义"
+    },
+    {
+      "word": "fluent",
+      "pos": "adj.",
+      "meaning": "流利的",
+      "examReason": "语言程度",
+      "mistake": "fluency 名词"
+    },
+    {
+      "word": "accent",
+      "pos": "n.",
+      "meaning": "口音",
+      "examReason": "发音话题",
+      "mistake": "与 dialect 区分"
+    },
+    {
+      "word": "pronunciation",
+      "pos": "n.",
+      "meaning": "发音",
+      "examReason": "语言学习",
+      "mistake": "pronounce 动词"
+    },
+    {
+      "word": "self-discipline",
+      "pos": "n.",
+      "meaning": "自律",
+      "examReason": "学习品质",
+      "mistake": "disciplined 形容词"
+    },
+    {
+      "word": "procrastinate",
+      "pos": "v.",
+      "meaning": "拖延",
+      "examReason": "学习习惯",
+      "mistake": "procrastination"
+    },
+    {
+      "word": "multitask",
+      "pos": "v.",
+      "meaning": "多任务处理",
+      "examReason": "工作习惯",
+      "mistake": "multitasking"
+    },
+    {
+      "word": "mindfulness",
+      "pos": "n.",
+      "meaning": "正念",
+      "examReason": "健康 lifestyle",
+      "mistake": "mindful 形容词"
+    },
+    {
+      "word": "meditation",
+      "pos": "n.",
+      "meaning": "冥想",
+      "examReason": "放松方式",
+      "mistake": "meditate 动词"
+    },
+    {
+      "word": "podcast",
+      "pos": "n.",
+      "meaning": "播客",
+      "examReason": "媒体 Part 1",
+      "mistake": "listen to podcasts"
+    },
+    {
+      "word": "streaming service",
+      "pos": "n. phr.",
+      "meaning": "流媒体服务",
+      "examReason": "娱乐话题",
+      "mistake": "Netflix 等"
+    },
+    {
+      "word": "binge-watch",
+      "pos": "v.",
+      "meaning": "刷剧",
+      "examReason": "媒体习惯",
+      "mistake": "非正式但常用"
+    },
+    {
+      "word": "social media influencer",
+      "pos": "n. phr.",
+      "meaning": "网红",
+      "examReason": "Part 1 新题相关",
+      "mistake": "influencer"
+    },
+    {
+      "word": "online shopping",
+      "pos": "n. phr.",
+      "meaning": "网购",
+      "examReason": "Shopping 话题",
+      "mistake": "e-commerce"
+    },
+    {
+      "word": "customer service",
+      "pos": "n.",
+      "meaning": "客服",
+      "examReason": "购物投诉",
+      "mistake": "after-sales service"
+    },
+    {
+      "word": "sustainable lifestyle",
+      "pos": "n. phr.",
+      "meaning": "可持续生活方式",
+      "examReason": "环境 Part 1",
+      "mistake": "sustainability"
+    },
+    {
+      "word": "renewable energy",
+      "pos": "n. phr.",
+      "meaning": "可再生能源",
+      "examReason": "Science 话题",
+      "mistake": "solar/wind"
+    },
+    {
+      "word": "stargazing",
+      "pos": "n.",
+      "meaning": "观星",
+      "examReason": "Space 新题",
+      "mistake": " gaze at stars"
+    },
+    {
+      "word": "public park",
+      "pos": "n. phr.",
+      "meaning": "公园",
+      "examReason": "Park 新题",
+      "mistake": "green space"
+    },
+    {
+      "word": "neighborhood",
+      "pos": "n.",
+      "meaning": "社区；街坊",
+      "examReason": "Area you live in",
+      "mistake": "英式 neighbourhood"
+    },
+    {
+      "word": "hometown pride",
+      "pos": "n. phr.",
+      "meaning": "家乡自豪感",
+      "examReason": "Hometown 话题",
+      "mistake": " proud of"
+    },
+    {
+      "word": "childhood memory",
+      "pos": "n. phr.",
+      "meaning": "童年记忆",
+      "examReason": "Part 2 高频",
+      "mistake": "memorable"
+    },
+    {
+      "word": "role model",
+      "pos": "n. phr.",
+      "meaning": "榜样",
+      "examReason": "人物 Part 2",
+      "mistake": "look up to"
+    },
+    {
+      "word": "life-changing",
+      "pos": "adj.",
+      "meaning": "改变人生的",
+      "examReason": "经历 Part 2",
+      "mistake": "experience"
+    },
+    {
+      "word": "once-in-a-lifetime",
+      "pos": "adj.",
+      "meaning": "千载难逢的",
+      "examReason": "经历强调",
+      "mistake": "连字符形容词"
+    },
+    {
+      "word": "memorable",
+      "pos": "adj.",
+      "meaning": "难忘的",
+      "examReason": "经历描述",
+      "mistake": "memory 名词"
+    },
+    {
+      "word": "rewarding",
+      "pos": "adj.",
+      "meaning": "有意义的；值得的",
+      "examReason": "工作/志愿",
+      "mistake": "reward 名词"
+    },
+    {
+      "word": "challenging",
+      "pos": "adj.",
+      "meaning": "有挑战的",
+      "examReason": "经历/工作",
+      "mistake": "challenge 名词"
+    },
+    {
+      "word": "overwhelming",
+      "pos": "adj.",
+      "meaning": "难以承受的",
+      "examReason": "情绪描述",
+      "mistake": "overwhelm 动词"
+    },
+    {
+      "word": "nostalgic",
+      "pos": "adj.",
+      "meaning": "怀旧的",
+      "examReason": "回忆话题",
+      "mistake": "nostalgia 名词"
+    },
+    {
+      "word": "grateful",
+      "pos": "adj.",
+      "meaning": "感激的",
+      "examReason": "情感表达",
+      "mistake": "gratitude 名词"
+    },
+    {
+      "word": "content",
+      "pos": "adj.",
+      "meaning": "满足的",
+      "examReason": "幸福感",
+      "mistake": "contentment；不要读成 content 内容"
+    },
+    {
+      "word": "fulfilled",
+      "pos": "adj.",
+      "meaning": "有成就感的",
+      "examReason": "工作满意度",
+      "mistake": "fulfillment"
+    },
+    {
+      "word": "to be fair",
+      "pos": "phr.",
+      "meaning": "公平地说",
+      "examReason": "平衡观点",
+      "mistake": "让步"
+    },
+    {
+      "word": "honestly speaking",
+      "pos": "phr.",
+      "meaning": "老实说",
+      "examReason": "真实想法",
+      "mistake": "frankly"
+    },
+    {
+      "word": "if I'm being honest",
+      "pos": "phr.",
+      "meaning": "说实话",
+      "examReason": "Part1",
+      "mistake": "口语"
+    },
+    {
+      "word": "it varies",
+      "pos": "phr.",
+      "meaning": "看情况",
+      "examReason": "避免绝对",
+      "mistake": "depends"
+    },
+    {
+      "word": "on a regular basis",
+      "pos": "phr.",
+      "meaning": "定期地",
+      "examReason": "习惯",
+      "mistake": "regularly"
+    },
+    {
+      "word": "the thing is",
+      "pos": "phr.",
+      "meaning": "其实",
+      "examReason": "解释",
+      "mistake": "口语"
+    },
+    {
+      "word": "come to think of it",
+      "pos": "phr.",
+      "meaning": "仔细想来",
+      "examReason": "回忆",
+      "mistake": "思考时间"
+    },
+    {
+      "word": "in the middle of nowhere",
+      "pos": "phr.",
+      "meaning": "偏远的",
+      "examReason": "地点",
+      "mistake": "remote"
+    },
+    {
+      "word": "a breath of fresh air",
+      "pos": "phr.",
+      "meaning": "令人耳目一新",
+      "examReason": "评价",
+      "mistake": "比喻"
+    },
+    {
+      "word": "get into the habit of",
+      "pos": "phr.",
+      "meaning": "养成习惯",
+      "examReason": "习惯",
+      "mistake": "habit"
+    },
+    {
+      "word": "make the most of",
+      "pos": "phr.",
+      "meaning": "充分利用",
+      "examReason": "建议",
+      "mistake": "full use of"
+    },
+    {
+      "word": "have a soft spot for",
+      "pos": "phr.",
+      "meaning": "特别喜欢",
+      "examReason": "偏好",
+      "mistake": "fond of"
+    },
+    {
+      "word": "can't get enough of",
+      "pos": "phr.",
+      "meaning": "非常迷恋",
+      "examReason": "强调喜欢",
+      "mistake": "love加强"
+    },
+    {
+      "word": "it rings a bell",
+      "pos": "phr.",
+      "meaning": "有点印象",
+      "examReason": "记忆",
+      "mistake": "familiar"
+    },
+    {
+      "word": "slip my mind",
+      "pos": "phr.",
+      "meaning": "忘了",
+      "examReason": "记忆",
+      "mistake": "forget口语"
+    },
+    {
+      "word": "a turning point",
+      "pos": "n.",
+      "meaning": "转折点",
+      "examReason": "Part2",
+      "mistake": "life-changing"
+    },
+    {
+      "word": "learning curve",
+      "pos": "n.",
+      "meaning": "学习曲线",
+      "examReason": "新技能",
+      "mistake": "steep curve"
+    },
+    {
+      "word": "comfort zone",
+      "pos": "n.",
+      "meaning": "舒适区",
+      "examReason": "挑战",
+      "mistake": "out of"
+    },
+    {
+      "word": "night owl",
+      "pos": "n.",
+      "meaning": "夜猫子",
+      "examReason": "作息",
+      "mistake": "early bird"
+    },
+    {
+      "word": "foodie",
+      "pos": "n.",
+      "meaning": "美食爱好者",
+      "examReason": "Food",
+      "mistake": "非正式"
+    },
+    {
+      "word": "workaholic",
+      "pos": "n.",
+      "meaning": "工作狂",
+      "examReason": "Work",
+      "mistake": "balance"
+    },
+    {
+      "word": "tech-savvy",
+      "pos": "adj.",
+      "meaning": "精通科技",
+      "examReason": "Technology",
+      "mistake": "digital native"
+    },
+    {
+      "word": "down-to-earth",
+      "pos": "adj.",
+      "meaning": "接地气的",
+      "examReason": "人物",
+      "mistake": "连字符"
+    },
+    {
+      "word": "easy-going",
+      "pos": "adj.",
+      "meaning": "随和的",
+      "examReason": "性格",
+      "mistake": "relaxed"
+    },
+    {
+      "word": "strong-willed",
+      "pos": "adj.",
+      "meaning": "意志坚强",
+      "examReason": "品质",
+      "mistake": "determined"
+    }
+  ]
+}

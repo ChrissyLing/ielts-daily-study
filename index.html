@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>雅思口语 · 每日学习</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Noto+Serif+SC:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f4f1ec;
+      --surface: #ffffff;
+      --text: #1a1a2e;
+      --text-muted: #5c5c72;
+      --accent: #c0392b;
+      --accent-soft: #fdecea;
+      --accent-words: #2563eb;
+      --accent-words-soft: #eff6ff;
+      --listening: #2563eb;
+      --reading: #059669;
+      --writing: #d97706;
+      --speaking: #7c3aed;
+      --radius: 16px;
+      --shadow: 0 4px 24px rgba(26, 26, 46, 0.08);
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "DM Sans", system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+    .loading, .error-panel {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 1rem;
+      color: var(--text-muted);
+    }
+    .spinner {
+      width: 40px; height: 40px;
+      border: 3px solid #e0ddd8;
+      border-top-color: var(--accent);
+      border-radius: 50%;
+      animation: spin 0.8s linear infinite;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .error-panel button {
+      padding: 0.5rem 1.25rem;
+      border: none; border-radius: 8px;
+      background: var(--accent); color: #fff; cursor: pointer;
+    }
+    .hero {
+      text-align: center;
+      padding: 3rem 1.5rem 2rem;
+      background: linear-gradient(135deg, #1a1a2e 0%, #2d2d4a 60%, #3d2c4a 100%);
+      color: #fff;
+    }
+    .hero-badge {
+      display: inline-block;
+      font-size: 0.75rem; font-weight: 600;
+      letter-spacing: 0.12em; text-transform: uppercase;
+      background: rgba(255,255,255,0.12);
+      padding: 0.35rem 0.9rem; border-radius: 999px;
+      margin-bottom: 1rem;
+    }
+    .hero h1 {
+      font-family: "Noto Serif SC", serif;
+      font-size: clamp(1.75rem, 4vw, 2.5rem);
+      font-weight: 700; margin-bottom: 0.5rem;
+    }
+    .hero-sub { color: rgba(255,255,255,0.72); font-size: 0.95rem; }
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 1.25rem 3rem; }
+    .module {
+      background: var(--surface);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 1.75rem;
+      margin-top: 1.5rem;
+    }
+    .module:first-of-type { margin-top: -1.5rem; }
+    .module-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 1.25rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid #f0ede8;
+    }
+    .module-title {
+      font-family: "Noto Serif SC", serif;
+      font-size: 1.25rem;
+      font-weight: 600;
+    }
+    .module-tag {
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+    }
+    .module--speaking .module-tag {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+    .module--words .module-tag {
+      background: var(--accent-words-soft);
+      color: var(--accent-words);
+    }
+    .module--speaking { border-top: 4px solid var(--accent); }
+    .module--words { border-top: 4px solid var(--accent-words); }
+    .topic-card {
+      padding: 0;
+      margin: 0;
+      background: transparent;
+      box-shadow: none;
+      border-left: none;
+    }
+    .topic-label {
+      font-size: 0.8rem; font-weight: 600; color: var(--accent);
+      text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 0.5rem;
+    }
+    .topic-title {
+      font-family: "Noto Serif SC", serif;
+      font-size: clamp(1.4rem, 3vw, 1.85rem);
+      font-weight: 600; margin-bottom: 0.35rem;
+    }
+    .topic-date { font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0.75rem; }
+    .topic-hint {
+      font-size: 0.88rem; color: var(--text-muted);
+      background: var(--accent-soft);
+      padding: 0.75rem 1rem; border-radius: 10px;
+    }
+    .tab-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1rem;
+    }
+    .tab-btn {
+      padding: 0.45rem 0.95rem;
+      font-size: 0.85rem;
+      font-weight: 600;
+      font-family: inherit;
+      border: 1px solid #e8e4df;
+      border-radius: 999px;
+      background: #faf9f7;
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .tab-btn:hover { border-color: #d0ccc6; color: var(--text); }
+    .tab-btn.is-active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    .module--words .tab-btn.is-active {
+      background: var(--accent-words);
+      border-color: var(--accent-words);
+    }
+    .tab-btn--word.is-active.tab-btn--listening { background: var(--listening); border-color: var(--listening); }
+    .tab-btn--word.is-active.tab-btn--reading { background: var(--reading); border-color: var(--reading); }
+    .tab-btn--word.is-active.tab-btn--writing { background: var(--writing); border-color: var(--writing); }
+    .tab-btn--word.is-active.tab-btn--speaking { background: var(--speaking); border-color: var(--speaking); }
+    .tab-btn--notebook.is-active { background: #7c3aed; border-color: #7c3aed; }
+    .word-card--notebook .word-card-header { border-top: 3px solid #7c3aed; }
+    .nav-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      margin-bottom: 1.25rem;
+      padding: 0.65rem 0.85rem;
+      background: #faf9f7;
+      border-radius: 12px;
+      border: 1px solid #f0ede8;
+    }
+    .nav-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.45rem 0.85rem;
+      font-size: 0.82rem;
+      font-weight: 600;
+      font-family: inherit;
+      border: 1px solid #e0ddd8;
+      border-radius: 8px;
+      background: #fff;
+      color: var(--text);
+      cursor: pointer;
+      transition: background 0.15s;
+      white-space: nowrap;
+    }
+    .nav-btn:hover { background: #f4f1ec; }
+    .nav-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+    .nav-info {
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      flex: 1;
+    }
+    .nav-info strong { color: var(--text); display: block; font-size: 0.9rem; }
+    .topic-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-bottom: 0.65rem;
+    }
+    .topic-badge {
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 0.2rem 0.55rem;
+      border-radius: 6px;
+    }
+    .topic-badge--part { background: #eeeae4; color: var(--text); }
+    .topic-badge--必考 { background: #fdecea; color: var(--accent); }
+    .topic-badge--新题 { background: #ecfdf5; color: #059669; }
+    .topic-badge--保留 { background: #eff6ff; color: #2563eb; }
+    .topic-summary {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin-bottom: 1rem;
+      line-height: 1.55;
+    }
+    .topic-block {
+      margin-bottom: 1rem;
+      padding: 0.85rem 1rem;
+      background: #faf9f7;
+      border-radius: 10px;
+      border: 1px solid #f0ede8;
+    }
+    .topic-block-title {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      margin-bottom: 0.5rem;
+    }
+    .topic-block ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+    .topic-block li {
+      font-size: 0.88rem;
+      padding-left: 1rem;
+      position: relative;
+      line-height: 1.45;
+    }
+    .topic-block li::before {
+      content: "·";
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-weight: 700;
+    }
+    .module--words .topic-block li::before { color: var(--accent-words); }
+    .topic-cue {
+      font-size: 0.88rem;
+      line-height: 1.6;
+      white-space: pre-line;
+      color: var(--text);
+    }
+    .keyword-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+    .keyword-tag {
+      font-size: 0.78rem;
+      padding: 0.2rem 0.55rem;
+      border-radius: 6px;
+      background: #fff;
+      border: 1px solid #e8e4df;
+      color: var(--text);
+    }
+    .stats-bar {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem; margin: 0 0 1.25rem;
+    }
+    .stat {
+      background: var(--surface);
+      border-radius: 12px; padding: 1rem;
+      text-align: center; box-shadow: var(--shadow);
+    }
+    .stat-value { display: block; font-size: 1.5rem; font-weight: 700; }
+    .module--speaking .stat-value { color: var(--accent); }
+    .module--words .stat-value { color: var(--accent-words); }
+    .stat-label { font-size: 0.78rem; color: var(--text-muted); }
+    .words-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+    }
+    .word-card {
+      background: var(--surface);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+    .word-card-header {
+      display: flex; align-items: center; gap: 0.75rem;
+      padding: 1.1rem 1.25rem;
+      border-bottom: 1px solid #f0ede8;
+    }
+    .word-card-icon { font-size: 1.5rem; }
+    .word-card-header h3 { font-size: 1rem; font-weight: 600; }
+    .word-card-header p { font-size: 0.75rem; color: var(--text-muted); }
+    .word-count {
+      margin-left: auto; font-size: 0.78rem; font-weight: 600;
+      padding: 0.2rem 0.6rem; border-radius: 999px;
+      background: #f4f1ec; color: var(--text-muted);
+    }
+    .word-card--listening .word-card-header { border-top: 3px solid var(--listening); }
+    .word-card--reading .word-card-header { border-top: 3px solid var(--reading); }
+    .word-card--writing .word-card-header { border-top: 3px solid var(--writing); }
+    .word-card--speaking .word-card-header { border-top: 3px solid var(--speaking); }
+    .word-list {
+      list-style: none;
+      padding: 0.75rem 1rem 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+    .word-entry {
+      padding: 0.85rem 1rem;
+      border-radius: 12px;
+      background: #faf9f7;
+      border: 1px solid #f0ede8;
+      transition: border-color 0.15s, box-shadow 0.15s;
+    }
+    .word-entry:hover {
+      border-color: #e0ddd8;
+      box-shadow: 0 2px 8px rgba(26, 26, 46, 0.04);
+    }
+    .word-entry-top {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      margin-bottom: 0.45rem;
+    }
+    .word-index {
+      font-size: 0.7rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      min-width: 1.4rem;
+      height: 1.4rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: #eeeae4;
+      border-radius: 6px;
+    }
+    .word-text {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+    .word-pos {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--accent-words);
+      background: var(--accent-words-soft);
+      padding: 0.15rem 0.5rem;
+      border-radius: 6px;
+    }
+    .play-btn {
+      margin-left: auto;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 2rem;
+      height: 2rem;
+      border: none;
+      border-radius: 999px;
+      background: #fff;
+      color: var(--accent-words);
+      cursor: pointer;
+      box-shadow: 0 1px 4px rgba(26, 26, 46, 0.1);
+      transition: transform 0.15s, background 0.15s;
+      flex-shrink: 0;
+    }
+    .play-btn:hover { transform: scale(1.08); background: var(--accent-words-soft); }
+    .play-btn.is-playing {
+      background: var(--accent-words);
+      color: #fff;
+      animation: pulse 0.8s ease infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.06); }
+    }
+    .word-meaning {
+      font-size: 0.9rem;
+      color: var(--text);
+      margin-bottom: 0.35rem;
+      padding-left: 1.9rem;
+    }
+    .word-meta {
+      font-size: 0.78rem;
+      line-height: 1.5;
+      padding-left: 1.9rem;
+      margin-top: 0.2rem;
+    }
+    .word-meta--exam { color: #059669; }
+    .word-meta--mistake { color: #b45309; }
+    .word-meta-label {
+      font-weight: 600;
+      margin-right: 0.25rem;
+    }
+    .word-know-row {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding-left: 1.9rem;
+      margin-top: 0.5rem;
+    }
+    .know-btn {
+      padding: 0.3rem 0.75rem;
+      font-size: 0.78rem;
+      font-weight: 600;
+      font-family: inherit;
+      border: 1px solid #e0ddd8;
+      border-radius: 999px;
+      background: #fff;
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .know-btn:hover { border-color: #c0bbb4; color: var(--text); }
+    .know-btn--known.is-active {
+      background: #ecfdf5;
+      border-color: #059669;
+      color: #059669;
+    }
+    .know-btn--unknown.is-active {
+      background: #fff7ed;
+      border-color: #d97706;
+      color: #d97706;
+    }
+    .word-entry--known { border-color: #bbf7d0; background: #fafffe; }
+    .word-entry--unknown { border-color: #fed7aa; background: #fffbf5; }
+    .notebook-empty {
+      text-align: center;
+      padding: 2.5rem 1rem;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+    .notebook-toolbar {
+      display: flex;
+      justify-content: flex-end;
+      gap: 0.5rem;
+      margin-bottom: 0.75rem;
+    }
+    .toolbar-btn {
+      padding: 0.35rem 0.75rem;
+      font-size: 0.78rem;
+      font-weight: 600;
+      font-family: inherit;
+      border: 1px solid #e0ddd8;
+      border-radius: 8px;
+      background: #fff;
+      color: var(--text-muted);
+      cursor: pointer;
+    }
+    .toolbar-btn:hover { background: #f4f1ec; color: var(--text); }
+    .module-footer {
+      text-align: center;
+      margin-top: 1.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid #f0ede8;
+    }
+    .refresh-btn {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      padding: 0.75rem 1.5rem;
+      font-size: 0.92rem; font-weight: 600; font-family: inherit;
+      color: #fff; border: none; border-radius: 999px; cursor: pointer;
+      transition: transform 0.15s, box-shadow 0.15s;
+    }
+    .refresh-btn--speaking {
+      background: var(--accent);
+      box-shadow: 0 4px 16px rgba(192,57,43,0.3);
+    }
+    .refresh-btn--speaking:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(192,57,43,0.4);
+    }
+    .refresh-btn--words {
+      background: var(--accent-words);
+      box-shadow: 0 4px 16px rgba(37,99,235,0.3);
+    }
+    .refresh-btn--words:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(37,99,235,0.4);
+    }
+    .refresh-btn:active { transform: translateY(0); }
+    .footer-note { margin-top: 0.6rem; font-size: 0.8rem; color: var(--text-muted); }
+    @media (max-width: 768px) {
+      .stats-bar { grid-template-columns: repeat(2, 1fr); }
+      .words-grid { grid-template-columns: 1fr; }
+      .word-meaning, .word-meta, .word-know-row { padding-left: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div id="app">
+    <div v-if="loading" class="loading">
+      <div class="spinner"></div>
+      <p>加载词汇数据中…</p>
+    </div>
+
+    <div v-else-if="error" class="error-panel">
+      <p>{{ error }}</p>
+      <button @click="loadData">重试</button>
+    </div>
+
+    <template v-else>
+      <header class="hero">
+        <div class="hero-badge">2026年5-8月 · 当季题库</div>
+        <h1>雅思 · 每日学习</h1>
+        <p class="hero-sub">口语主题与单词独立练习 · 顶部切换分类</p>
+      </header>
+
+      <main class="container">
+        <!-- 口语模块 -->
+        <section class="module module--speaking">
+          <div class="module-header">
+            <h2 class="module-title">口语主题</h2>
+            <span class="module-tag">{{ seasonLabel }} · {{ data.topics.length }} 题</span>
+          </div>
+
+          <div class="tab-bar">
+            <button
+              v-for="f in topicFilters"
+              :key="f.key"
+              type="button"
+              class="tab-btn"
+              :class="{ 'is-active': topicFilter === f.key }"
+              @click="topicFilter = f.key"
+            >{{ f.label }}</button>
+          </div>
+
+          <div class="nav-bar">
+            <button type="button" class="nav-btn" @click="prevTopic">← 上一题</button>
+            <div class="nav-info">
+              <strong>{{ topicPositionLabel }}</strong>
+              {{ topicFormattedDate }}
+            </div>
+            <button type="button" class="nav-btn" @click="nextTopic">下一题 →</button>
+          </div>
+
+          <div v-if="currentTopic" class="topic-card">
+            <div class="topic-badges">
+              <span class="topic-badge topic-badge--part">{{ currentTopic.part }}</span>
+              <span v-if="currentTopic.tag" class="topic-badge" :class="'topic-badge--' + currentTopic.tag">{{ currentTopic.tag }}</span>
+            </div>
+            <h3 class="topic-title">
+              {{ currentTopic.titleEn }}
+              <span v-if="currentTopic.titleZh"> · {{ currentTopic.titleZh }}</span>
+            </h3>
+            <p v-if="currentTopic.summary" class="topic-summary">{{ currentTopic.summary }}</p>
+
+            <div v-if="currentTopic.questions && currentTopic.questions.length" class="topic-block">
+              <div class="topic-block-title">{{ currentTopic.part === 'Part 2' ? 'Part 2 提示问题' : 'Part 1 常见问题' }}</div>
+              <ul>
+                <li v-for="(q, i) in currentTopic.questions" :key="'q-' + i">{{ q }}</li>
+              </ul>
+            </div>
+
+            <div v-if="currentTopic.cueCard" class="topic-block">
+              <div class="topic-block-title">Part 2 Cue Card 题卡</div>
+              <p class="topic-cue">{{ currentTopic.cueCard }}</p>
+            </div>
+
+            <div v-if="currentTopic.part3 && currentTopic.part3.length" class="topic-block">
+              <div class="topic-block-title">Part 3 延伸问题</div>
+              <ul>
+                <li v-for="(q, i) in currentTopic.part3" :key="'p3-' + i">{{ q }}</li>
+              </ul>
+            </div>
+
+            <div v-if="currentTopic.tips" class="topic-block">
+              <div class="topic-block-title">备考提示</div>
+              <p class="topic-summary" style="margin:0">{{ currentTopic.tips }}</p>
+            </div>
+
+            <div v-if="currentTopic.keywords && currentTopic.keywords.length" class="topic-block">
+              <div class="topic-block-title">高分关键词</div>
+              <div class="keyword-list">
+                <span v-for="kw in currentTopic.keywords" :key="kw" class="keyword-tag">{{ kw }}</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="module-footer">
+            <button class="refresh-btn refresh-btn--speaking" @click="nextTopic">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M23 4v6h-6M1 20v-6h6"/>
+                <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/>
+              </svg>
+              下一题 →
+            </button>
+            <p class="footer-note">使用上方 Tab 筛选 Part 1/2，← → 切换题目</p>
+          </div>
+        </section>
+
+        <!-- 单词模块 -->
+        <section class="module module--words">
+          <div class="module-header">
+            <h2 class="module-title">每日单词</h2>
+            <span class="module-tag">词库 {{ totalWordBank }} 词</span>
+          </div>
+          <p class="topic-date" style="margin-bottom: 1rem;">{{ wordFormattedDate }}</p>
+
+          <div class="tab-bar">
+            <button
+              v-for="cat in categories"
+              :key="cat.key"
+              type="button"
+              class="tab-btn tab-btn--word"
+              :class="['tab-btn--' + cat.key, { 'is-active': activeWordTab === cat.key }]"
+              @click="activeWordTab = cat.key"
+            >{{ cat.icon }} {{ cat.label }}</button>
+            <button
+              type="button"
+              class="tab-btn tab-btn--word tab-btn--notebook"
+              :class="{ 'is-active': activeWordTab === 'notebook' }"
+              @click="activeWordTab = 'notebook'"
+            >📕 生词本<span v-if="unknownBookCount"> ({{ unknownBookCount }})</span></button>
+          </div>
+
+          <div v-if="activeWordTab !== 'notebook'" class="nav-bar">
+            <button type="button" class="nav-btn" @click="prevWordSet">← 上一组</button>
+            <div class="nav-info">
+              <strong>{{ activeCategory?.label }} · {{ wordSetLabel }}</strong>
+              本组 {{ currentCategoryWords.length }} 词 / 词库 {{ currentCategoryBankSize }}
+            </div>
+            <button type="button" class="nav-btn" @click="nextWordSet">下一组 →</button>
+          </div>
+
+          <article
+            v-if="activeWordTab === 'notebook'"
+            class="word-card word-card--notebook"
+          >
+            <header class="word-card-header">
+              <span class="word-card-icon">📕</span>
+              <div>
+                <h3>我的生词本</h3>
+                <p>标记「不认识」的单词会自动收录</p>
+              </div>
+              <span class="word-count">{{ unknownBookCount }} 词</span>
+            </header>
+            <div v-if="unknownBookCount" class="notebook-toolbar">
+              <button type="button" class="toolbar-btn" @click="exportUnknownBook">导出 JSON</button>
+              <button type="button" class="toolbar-btn" @click="clearUnknownBook">清空生词本</button>
+            </div>
+            <p v-if="!unknownBookCount" class="notebook-empty">
+              还没有生词。学习时在单词下方点「不认识」即可加入。
+            </p>
+            <ul v-else class="word-list">
+              <li
+                v-for="(entry, index) in unknownBook"
+                :key="entry.key"
+                class="word-entry word-entry--unknown"
+              >
+                <div class="word-entry-top">
+                  <span class="word-index">{{ index + 1 }}</span>
+                  <span class="word-text">{{ entry.word }}</span>
+                  <span v-if="entry.pos" class="word-pos">{{ entry.pos }}</span>
+                  <span class="word-pos" style="background:#f4f1ec;color:#5c5c72">{{ entry.categoryLabel }}</span>
+                  <button
+                    type="button"
+                    class="play-btn"
+                    :class="{ 'is-playing': playingKey === entry.category + entry.word }"
+                    @click="playWord(entry, entry.category)"
+                  >
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M3 10v4h4l5 5V5L7 10H3zm13.5 2c0-1.77-1.02-3.29-2.5-4.03v8.06c1.48-.74 2.5-2.26 2.5-4.03z"/>
+                    </svg>
+                  </button>
+                </div>
+                <p v-if="entry.meaning" class="word-meaning">{{ entry.meaning }}</p>
+                <p v-if="entry.examReason" class="word-meta word-meta--exam">
+                  <span class="word-meta-label">常考</span>{{ entry.examReason }}
+                </p>
+                <p v-if="entry.mistake" class="word-meta word-meta--mistake">
+                  <span class="word-meta-label">易错</span>{{ entry.mistake }}
+                </p>
+                <div class="word-know-row">
+                  <button
+                    type="button"
+                    class="know-btn know-btn--known"
+                    :class="{ 'is-active': getWordStatus(entry.category, entry.word) === 'known' }"
+                    @click="markWord(entry.category, entry, 'known')"
+                  >认识了，移出</button>
+                </div>
+              </li>
+            </ul>
+          </article>
+
+          <article
+            v-else-if="activeCategory"
+            class="word-card"
+            :class="'word-card--' + activeCategory.key"
+          >
+            <header class="word-card-header">
+              <span class="word-card-icon">{{ activeCategory.icon }}</span>
+              <div>
+                <h3>{{ activeCategory.label }}</h3>
+                <p>{{ activeCategory.labelEn }}</p>
+              </div>
+              <span class="word-count">{{ currentCategoryWords.length }} 词</span>
+            </header>
+            <ul class="word-list">
+              <li
+                v-for="(entry, index) in currentCategoryWords"
+                :key="activeCategory.key + '-' + index + '-' + entry.word"
+                class="word-entry"
+                :class="{
+                  'word-entry--known': getWordStatus(activeCategory.key, entry.word) === 'known',
+                  'word-entry--unknown': getWordStatus(activeCategory.key, entry.word) === 'unknown'
+                }"
+              >
+                <div class="word-entry-top">
+                  <span class="word-index">{{ index + 1 }}</span>
+                  <span class="word-text">{{ entry.word }}</span>
+                  <span v-if="entry.pos" class="word-pos">{{ entry.pos }}</span>
+                  <button
+                    type="button"
+                    class="play-btn"
+                    :class="{ 'is-playing': playingKey === activeCategory.key + entry.word }"
+                    :title="'播放 ' + entry.word"
+                    @click="playWord(entry, activeCategory.key)"
+                  >
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M3 10v4h4l5 5V5L7 10H3zm13.5 2c0-1.77-1.02-3.29-2.5-4.03v8.06c1.48-.74 2.5-2.26 2.5-4.03z"/>
+                    </svg>
+                  </button>
+                </div>
+                <p v-if="entry.meaning" class="word-meaning">{{ entry.meaning }}</p>
+                <p v-if="entry.examReason" class="word-meta word-meta--exam">
+                  <span class="word-meta-label">常考</span>{{ entry.examReason }}
+                </p>
+                <p v-if="entry.mistake" class="word-meta word-meta--mistake">
+                  <span class="word-meta-label">易错</span>{{ entry.mistake }}
+                </p>
+                <div class="word-know-row">
+                  <button
+                    type="button"
+                    class="know-btn know-btn--known"
+                    :class="{ 'is-active': getWordStatus(activeCategory.key, entry.word) === 'known' }"
+                    @click="markWord(activeCategory.key, entry, 'known')"
+                  >认识</button>
+                  <button
+                    type="button"
+                    class="know-btn know-btn--unknown"
+                    :class="{ 'is-active': getWordStatus(activeCategory.key, entry.word) === 'unknown' }"
+                    @click="markWord(activeCategory.key, entry, 'unknown')"
+                  >不认识</button>
+                </div>
+              </li>
+            </ul>
+          </article>
+
+          <div v-if="activeWordTab !== 'notebook'" class="module-footer">
+            <button class="refresh-btn refresh-btn--words" @click="nextWordSet">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M23 4v6h-6M1 20v-6h6"/>
+                <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/>
+              </svg>
+              下一组单词 →
+            </button>
+            <p class="footer-note">顶部 Tab 切换听说读写，← → 切换当前分类的单词组</p>
+          </div>
+        </section>
+      </main>
+    </template>
+  </div>
+
+  <script src="https://unpkg.com/vue@3/dist/vue.global.prod.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
